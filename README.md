@@ -31,7 +31,7 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 <!-- MODS:START -->
 <p align="center">Small, configurable quality-of-life mods for Build 42.</p>
 
-<p align="center"><b>10</b> mods · <b>139K+</b> subscribers · <b>162K</b> visits · <b>86%</b> conversion · <b>5.1K</b> favorites</p>
+<p align="center"><b>10</b> mods · <b>139K+</b> subscribers · <b>162K</b> visits · <b>86%</b> of visitors subscribe · <b>5.1K</b> favorites</p>
 
 <table>
   <tr>
@@ -57,6 +57,16 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 </table>
 
 <p align="center">
+  <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE">
+    <img src="https://i.ytimg.com/vi/Co_qMpWmnCE/maxresdefault.jpg" width="600" alt="Better Corpse Burning: vanilla vs mod comparison" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Code Smith compared Better Corpse Burning with the vanilla corpse burn.</sub>
+</p>
+
+<p align="center">
   <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><b>Browse all 10 mods →</b></a>
 </p>
 
@@ -70,23 +80,13 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 <!-- MODS:END -->
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE">
-    <img src="https://i.ytimg.com/vi/Co_qMpWmnCE/maxresdefault.jpg" width="600" alt="Better Corpse Burning: vanilla vs mod comparison" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>Code Smith compared Better Corpse Burning with the vanilla corpse burn.</sub>
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/drivarc-logo.png" width="28" alt="" /> Drivarc</h2>
 
 <p align="center">
-  A Flutter app for tracking fuel, maintenance and vehicle expenses. Offline-first, with OCR receipt scanning, encrypted backup and Material 3. Published on Google Play.
+  A Flutter app for tracking fuel, maintenance and vehicle expenses. Offline-first, with OCR receipt scanning, encrypted backup and Material 3.
 </p>
 
 <p align="center">
@@ -128,10 +128,6 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 </p>
 
 <p align="center">
-  Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. Four reviews: usability, accessibility, Core Web Vitals and interface copy. The <code>erogz</code> router picks the right reviews for the task.
-</p>
-
-<p align="center">
   <a href="https://github.com/Erogz/Skills">GitHub</a>
 </p>
 
@@ -146,16 +142,16 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 </p>
 
 <p align="center">
-  The game's developer reviewed it and confirmed it was allowed. That Reddit comment has since been deleted. The <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming/blob/main/assets/DeveloperAnswered.png">screenshot</a> is the only record left.
-</p>
-
-<p align="center">
   <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming">
     <img src="https://raw.githubusercontent.com/Erogz/OpenFrontIO-TroopTiming/main/assets/TroopTiming1.png" width="46%" alt="Troop timing overlay with low troops" />
   </a>
   <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming">
     <img src="https://raw.githubusercontent.com/Erogz/OpenFrontIO-TroopTiming/main/assets/TroopTiming2.png" width="46%" alt="Troop timing overlay with high troops" />
   </a>
+</p>
+
+<p align="center">
+  <sub>The game's developer confirmed it was allowed. The original comment is gone; the <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming/blob/main/assets/DeveloperAnswered.png">screenshot</a> is the only record.</sub>
 </p>
 
 <p align="center">

@@ -112,7 +112,7 @@ function render(mods, eol) {
   lines.push(
     `<p align="center"><b>${mods.length}</b> mods · <b>${Math.floor(
       totalSubs / 1000,
-    )}K+</b> subscribers · <b>${compact(totalViews)}</b> visits · <b>${conversion}%</b> conversion · <b>${compact(
+    )}K+</b> subscribers · <b>${compact(totalViews)}</b> visits · <b>${conversion}%</b> of visitors subscribe · <b>${compact(
       totalFavs,
     )}</b> favorites</p>`,
   );
@@ -135,6 +135,20 @@ function render(mods, eol) {
   }
   lines.push("  </tr>");
   lines.push("</table>");
+  lines.push("");
+  lines.push('<p align="center">');
+  lines.push('  <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE">');
+  lines.push(
+    '    <img src="https://i.ytimg.com/vi/Co_qMpWmnCE/maxresdefault.jpg" width="600" alt="Better Corpse Burning: vanilla vs mod comparison" />',
+  );
+  lines.push("  </a>");
+  lines.push("</p>");
+  lines.push("");
+  lines.push('<p align="center">');
+  lines.push(
+    "  <sub>Code Smith compared Better Corpse Burning with the vanilla corpse burn.</sub>",
+  );
+  lines.push("</p>");
   lines.push("");
   lines.push('<p align="center">');
   lines.push(
