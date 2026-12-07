@@ -1,6 +1,6 @@
 <!-- Başlık -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/hero.svg" width="100%" alt="EROGZ, software developer. Web, Flutter and Rust. Mods, tools and apps." />
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/hero.svg" width="100%" alt="EROGZ. Web, Flutter and Rust. Mods, tools and apps." />
 </p>
 
 <!-- Hakkında -->
@@ -31,7 +31,7 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 <!-- MODS:START -->
 <p align="center">Small, configurable quality-of-life mods for Build 42.</p>
 
-<p align="center"><b>10</b> mods · <b>139K+</b> subscribers · <b>5.1K</b> favorites · <b>162K</b> visits</p>
+<p align="center"><b>10</b> mods · <b>139K+</b> subscribers · <b>162K</b> visits · <b>86%</b> conversion · <b>5.1K</b> favorites</p>
 
 <table>
   <tr>
@@ -101,7 +101,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 <h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/CommitQuill/main/docs/logo.png" width="28" alt="" /> CommitQuill</h2>
 
 <p align="center">
-  A small Windows tray app that writes Conventional Commits from your git diff, using a local Ollama model. Built with Rust and Slint. No cloud, no telemetry.
+  A small Windows tray app that writes Conventional Commits from your git diff, using a local model server. Built with Rust and Slint. No cloud, no telemetry.
 </p>
 
 <p align="center">
@@ -128,7 +128,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 </p>
 
 <p align="center">
-  Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. Four reviews: usability, accessibility, Core Web Vitals and interface copy. One router skill picks the right one for the task.
+  Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. Four reviews: usability, accessibility, Core Web Vitals and interface copy. The <code>erogz</code> router picks the right reviews for the task.
 </p>
 
 <p align="center">

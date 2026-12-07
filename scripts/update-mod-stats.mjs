@@ -102,6 +102,7 @@ function render(mods, eol) {
   const totalSubs = mods.reduce((sum, m) => sum + m.subs, 0);
   const totalFavs = mods.reduce((sum, m) => sum + m.favs, 0);
   const totalViews = mods.reduce((sum, m) => sum + m.views, 0);
+  const conversion = Math.round((totalSubs / totalViews) * 100);
   const lines = [];
 
   lines.push(
@@ -111,9 +112,9 @@ function render(mods, eol) {
   lines.push(
     `<p align="center"><b>${mods.length}</b> mods · <b>${Math.floor(
       totalSubs / 1000,
-    )}K+</b> subscribers · <b>${compact(totalFavs)}</b> favorites · <b>${compact(
-      totalViews,
-    )}</b> visits</p>`,
+    )}K+</b> subscribers · <b>${compact(totalViews)}</b> visits · <b>${conversion}%</b> conversion · <b>${compact(
+      totalFavs,
+    )}</b> favorites</p>`,
   );
   lines.push("");
   lines.push("<table>");
