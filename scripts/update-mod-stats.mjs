@@ -102,11 +102,15 @@ function render(mods, eol) {
   const others = mods.filter((m) => !m.featured);
   const lines = [];
 
-  lines.push("Small, configurable quality-of-life mods for Build 42.");
+  lines.push('<p align="center">');
+  lines.push(
+    `  <a href="${COLLECTION_URL}"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/tagline-mods.svg" width="640" alt="Small, configurable quality-of-life mods for Build 42" /></a>`,
+  );
+  lines.push("</p>");
   lines.push("");
   lines.push('<p align="center">');
   lines.push(
-    '  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/mods-stats.svg" width="100%" alt="Steam Workshop totals" />',
+    `  <a href="${COLLECTION_URL}"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/mods-stats.svg" width="100%" alt="Steam Workshop totals" /></a>`,
   );
   lines.push("</p>");
   lines.push("");
@@ -135,15 +139,19 @@ function render(mods, eol) {
   );
   lines.push("</p>");
   lines.push("");
+  lines.push('<p align="center">');
   lines.push(
     `Also on the Workshop: ${others
-      .map((m) => `[${m.name}](${itemUrl(m.id)})`)
+      .map((m) => `<a href="${itemUrl(m.id)}">${m.name}</a>`)
       .join(" · ")}`,
   );
+  lines.push("</p>");
   lines.push("");
+  lines.push('<p align="center">');
   lines.push(
     "<sub>Workshop numbers refresh automatically on the 1st of each month.</sub>",
   );
+  lines.push("</p>");
 
   return lines.join(eol);
 }

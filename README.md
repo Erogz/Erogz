@@ -1,6 +1,6 @@
 <!-- Başlık -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/hero.svg" width="100%" alt="EROGZ, Project Zomboid modder and developer" />
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/hero.svg" width="100%" alt="EROGZ, software developer" />
 </p>
 
 <!-- Hakkında -->
@@ -24,7 +24,7 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-mods.svg" width="640" alt="Project Zomboid Mods" />
+  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-mods.svg" width="640" alt="Project Zomboid Mods" /></a>
 </p>
 
 <p align="center">
@@ -33,10 +33,12 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 </p>
 
 <!-- MODS:START -->
-Small, configurable quality-of-life mods for Build 42.
+<p align="center">
+  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/tagline-mods.svg" width="640" alt="Small, configurable quality-of-life mods for Build 42" /></a>
+</p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/mods-stats.svg" width="100%" alt="Steam Workshop totals" />
+  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/mods-stats.svg" width="100%" alt="Steam Workshop totals" /></a>
 </p>
 
 <table>
@@ -66,9 +68,13 @@ Small, configurable quality-of-life mods for Build 42.
   <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><b>Browse all 10 mods →</b></a>
 </p>
 
-Also on the Workshop: [All Crayons](https://steamcommunity.com/sharedfiles/filedetails/?id=3791212955) · [More Sheet Recipes](https://steamcommunity.com/sharedfiles/filedetails/?id=3791681525) · [Kentucky Occupations and Traits](https://steamcommunity.com/sharedfiles/filedetails/?id=3792437164) · [Metal Barrel Rain Collector](https://steamcommunity.com/sharedfiles/filedetails/?id=3793095470) · [Fish Guts Bait](https://steamcommunity.com/sharedfiles/filedetails/?id=3793432995) · [Numeric Condition](https://steamcommunity.com/sharedfiles/filedetails/?id=3796018564) · [Uncapped FPS](https://steamcommunity.com/sharedfiles/filedetails/?id=3796005988)
+<p align="center">
+Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3791212955">All Crayons</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3791681525">More Sheet Recipes</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3792437164">Kentucky Occupations and Traits</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3793095470">Metal Barrel Rain Collector</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3793432995">Fish Guts Bait</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3796018564">Numeric Condition</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3796005988">Uncapped FPS</a>
+</p>
 
+<p align="center">
 <sub>Workshop numbers refresh automatically on the 1st of each month.</sub>
+</p>
 <!-- MODS:END -->
 
 <p align="center">
@@ -76,7 +82,7 @@ Also on the Workshop: [All Crayons](https://steamcommunity.com/sharedfiles/filed
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-youtube.svg" width="640" alt="Featured on YouTube" />
+  <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-youtube.svg" width="640" alt="Featured on YouTube" /></a>
 </p>
 
 <p align="center">
@@ -94,10 +100,12 @@ Also on the Workshop: [All Crayons](https://steamcommunity.com/sharedfiles/filed
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-commitquill.svg" width="640" alt="CommitQuill" />
+  <a href="https://github.com/Erogz/CommitQuill"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-commitquill.svg" width="640" alt="CommitQuill" /></a>
 </p>
 
-A small Windows tray app that writes Conventional Commits from your git diff, using a local Ollama model. Built with Rust and Slint. No cloud, no telemetry.
+<p align="center">
+  A small Windows tray app that writes Conventional Commits from your git diff, using a local Ollama model. Built with Rust and Slint. No cloud, no telemetry.
+</p>
 
 <p align="center">
   <a href="https://github.com/Erogz/CommitQuill">
@@ -115,7 +123,7 @@ A small Windows tray app that writes Conventional Commits from your git diff, us
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-skills.svg" width="640" alt="Agent Skills" />
+  <a href="https://github.com/Erogz/Skills"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-skills.svg" width="640" alt="Agent Skills" /></a>
 </p>
 
 <p align="center">
@@ -124,7 +132,9 @@ A small Windows tray app that writes Conventional Commits from your git diff, us
   </a>
 </p>
 
-Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. The first one is a severity-rated usability review against Nielsen's 10 heuristics.
+<p align="center">
+  Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. The first one is a severity-rated usability review against Nielsen's 10 heuristics.
+</p>
 
 <p align="center">
   <a href="https://github.com/Erogz/Skills">GitHub</a>
@@ -135,12 +145,16 @@ Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. 
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-openfront.svg" width="640" alt="OpenFront Troop Timing" />
+  <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-openfront.svg" width="640" alt="OpenFront Troop Timing" /></a>
 </p>
 
-A Tampermonkey userscript that overlays real-time troop timing on [OpenFront.io](https://openfront.io/). It only reads and visualizes existing game data and never acts for the player.
+<p align="center">
+  A Tampermonkey userscript that overlays real-time troop timing on <a href="https://openfront.io/">OpenFront.io</a>. It only reads and visualizes existing game data and never acts for the player.
+</p>
 
-The game's developer reviewed it and confirmed it was allowed. That Reddit comment has since been deleted. The [screenshot](https://github.com/Erogz/OpenFrontIO-TroopTiming/blob/main/assets/DeveloperAnswered.png) is the only record left.
+<p align="center">
+  The game's developer reviewed it and confirmed it was allowed. That Reddit comment has since been deleted. The <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming/blob/main/assets/DeveloperAnswered.png">screenshot</a> is the only record left.
+</p>
 
 <p align="center">
   <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming">
@@ -189,7 +203,7 @@ The game's developer reviewed it and confirmed it was allowed. That Reddit comme
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-streak.svg" width="640" alt="GitHub Streak" />
+  <a href="https://github.com/Erogz"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-streak.svg" width="640" alt="GitHub Streak" /></a>
 </p>
 
 <p align="center">
