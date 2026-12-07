@@ -98,6 +98,23 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-drivarc.svg" width="640" alt="Drivarc" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/drivarc-text.svg" width="800" alt="Drivarc is a Flutter app for tracking fuel, maintenance and vehicle expenses. Offline-first, with OCR receipt scanning, encrypted backup and Material 3. Published on Google Play." />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/drivarc-shot-1.png" width="230" alt="Drivarc dashboard" />
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/drivarc-shot-2.png" width="230" alt="Drivarc receipt scanning" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
   <a href="https://github.com/Erogz/CommitQuill"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-commitquill.svg" width="640" alt="CommitQuill" /></a>
 </p>
 
@@ -131,7 +148,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/skills-text.svg" width="800" alt="Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. The first one is a severity-rated usability review against Nielsen's 10 heuristics." />
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/skills-text.svg" width="800" alt="Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. Four reviews: usability, accessibility, Core Web Vitals and interface copy. One router skill picks the right one for the task." />
 </p>
 
 <p align="center">

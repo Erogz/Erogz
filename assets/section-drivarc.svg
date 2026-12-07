@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 140" width="800" height="140" role="img" aria-label="Drivarc">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect x="298.65" y="44" width="52" height="52" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="140" rx="28" fill="url(#bg)"/>
+  <ellipse cx="400" cy="30" rx="260" ry="90" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="799" height="139" rx="27.5" fill="none" stroke="#1e293b"/>
+
+  <image x="298.65" y="44" width="52" height="52" href="data:image/png;base64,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" clip-path="url(#clip)"/>
+  <text x="366.65" y="84" fill="#ffffff" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2">Drivarc</text>
+</svg>
