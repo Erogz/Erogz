@@ -76,14 +76,6 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 <!-- MODS:END -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
-</p>
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-youtube.svg" width="640" alt="Featured on YouTube" /></a>
-</p>
-
-<p align="center">
   <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE">
     <img src="https://i.ytimg.com/vi/Co_qMpWmnCE/maxresdefault.jpg" width="600" alt="Better Corpse Burning: vanilla vs mod comparison" />
   </a>
