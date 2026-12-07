@@ -104,7 +104,7 @@ function render(mods, eol) {
 
   lines.push('<p align="center">');
   lines.push(
-    `  <a href="${COLLECTION_URL}"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/tagline-mods.svg" width="640" alt="Small, configurable quality-of-life mods for Build 42" /></a>`,
+    `  <a href="${COLLECTION_URL}"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/tagline-mods.svg" width="800" alt="Small, configurable quality-of-life mods for Build 42" /></a>`,
   );
   lines.push("</p>");
   lines.push("");
@@ -170,14 +170,14 @@ function renderStatsSvg(mods) {
   const cols = stats
     .map(([value, label], i) => {
       const x = 125 + i * 250;
-      return `  <text x="${x}" y="70" text-anchor="middle" fill="url(#g)" font-family="${font}" font-size="46" font-weight="800">${value}</text>
-  <text x="${x}" y="98" text-anchor="middle" fill="#64748b" font-family="${font}" font-size="12" font-weight="600" letter-spacing="2.4">${label}</text>`;
+      return `  <text x="${x}" y="68" text-anchor="middle" fill="#ffffff" font-family="${font}" font-size="46" font-weight="800">${value}</text>
+  <text x="${x}" y="96" text-anchor="middle" fill="#ffffff" font-family="${font}" font-size="13" font-weight="600" letter-spacing="2.4">${label}</text>`;
     })
     .join("\n");
   const seps = [250, 500, 750]
     .map(
       (x) =>
-        `  <rect x="${x}" y="40" width="1" height="64" fill="#0d9488" opacity="0.22"/>`,
+        `  <rect x="${x}" y="40" width="1" height="64" fill="#2dd4bf" opacity="0.2"/>`,
     )
     .join("\n");
 
@@ -185,11 +185,13 @@ function renderStatsSvg(mods) {
     .map(([value, label]) => `${value} ${label.toLowerCase()}`)
     .join(", ")}">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0d9488"/>
-      <stop offset="1" stop-color="#2563eb"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0f172a"/>
     </linearGradient>
   </defs>
+  <rect x="0" y="0" width="1000" height="140" rx="24" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="999" height="139" rx="23.5" fill="none" stroke="#1e293b"/>
 ${seps}
 ${cols}
 </svg>

@@ -12,11 +12,9 @@
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-about.svg" width="640" alt="About" />
 </p>
 
-I've built web, Flutter and Windows desktop apps, and quality-of-life mods for Project Zomboid.
-
-My main stack is JavaScript/React, Python, Dart/Flutter and Rust. For game work I use Lua on Project Zomboid and Luau on Roblox. I prefer small, configurable tools that solve one problem well.
-
-Automotive Technology associate degree; now finishing one in Computer Programming.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/about-text.svg" width="800" alt="I've built web, Flutter and Windows desktop apps, and quality-of-life mods for Project Zomboid. My main stack is JavaScript/React, Python, Dart/Flutter and Rust. For game work I use Lua on Project Zomboid and Luau on Roblox. I prefer small, configurable tools that solve one problem well. Automotive Technology associate degree; now finishing one in Computer Programming." />
+</p>
 
 <!-- Modlar (scripts/update-mod-stats.mjs tarafından otomatik güncellenir) -->
 <p align="center">
@@ -34,7 +32,7 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 
 <!-- MODS:START -->
 <p align="center">
-  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/tagline-mods.svg" width="640" alt="Small, configurable quality-of-life mods for Build 42" /></a>
+  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/tagline-mods.svg" width="800" alt="Small, configurable quality-of-life mods for Build 42" /></a>
 </p>
 
 <p align="center">
@@ -104,7 +102,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 </p>
 
 <p align="center">
-  A small Windows tray app that writes Conventional Commits from your git diff, using a local Ollama model. Built with Rust and Slint. No cloud, no telemetry.
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/commitquill-text.svg" width="800" alt="A small Windows tray app that writes Conventional Commits from your git diff, using a local Ollama model. Built with Rust and Slint. No cloud, no telemetry." />
 </p>
 
 <p align="center">
@@ -133,7 +131,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 </p>
 
 <p align="center">
-  Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. The first one is a severity-rated usability review against Nielsen's 10 heuristics.
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/skills-text.svg" width="800" alt="Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. The first one is a severity-rated usability review against Nielsen's 10 heuristics." />
 </p>
 
 <p align="center">
@@ -149,11 +147,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 </p>
 
 <p align="center">
-  A Tampermonkey userscript that overlays real-time troop timing on <a href="https://openfront.io/">OpenFront.io</a>. It only reads and visualizes existing game data and never acts for the player.
-</p>
-
-<p align="center">
-  The game's developer reviewed it and confirmed it was allowed. That Reddit comment has since been deleted. The <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming/blob/main/assets/DeveloperAnswered.png">screenshot</a> is the only record left.
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/openfront-text.svg" width="800" alt="A Tampermonkey userscript that overlays real-time troop timing on OpenFront.io. It only reads and visualizes existing game data and never acts for the player. The game's developer reviewed it and confirmed it was allowed. That Reddit comment has since been deleted. The screenshot is the only record left." />
 </p>
 
 <p align="center">
