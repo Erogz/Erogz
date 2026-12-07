@@ -32,7 +32,7 @@
 
 <!-- MODS:START -->
 <p align="center">
-  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/tagline-mods.svg" width="800" alt="Small, configurable quality-of-life mods for Build 42" /></a>
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/tagline-mods.svg" width="800" alt="Small, configurable quality-of-life mods for Build 42" />
 </p>
 
 <p align="center">

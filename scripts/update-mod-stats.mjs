@@ -104,7 +104,7 @@ function render(mods, eol) {
 
   lines.push('<p align="center">');
   lines.push(
-    `  <a href="${COLLECTION_URL}"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/tagline-mods.svg" width="800" alt="Small, configurable quality-of-life mods for Build 42" /></a>`,
+    `  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/tagline-mods.svg" width="800" alt="Small, configurable quality-of-life mods for Build 42" />`,
   );
   lines.push("</p>");
   lines.push("");
