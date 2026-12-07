@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 102" width="800" height="102" role="img" aria-label="A small Windows tray app that writes Conventional Commits from your git diff, using a local Ollama model. Built with Rust and Slint. No cloud, no telemetry.">
-  <text x="48" y="32" fill="#ffffff" stroke="#0b1220" stroke-width="1.5" paint-order="stroke" stroke-linejoin="round" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="19">A small Windows tray app that writes Conventional Commits from your git diff,</text>
-  <text x="48" y="62" fill="#ffffff" stroke="#0b1220" stroke-width="1.5" paint-order="stroke" stroke-linejoin="round" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="19">using a local Ollama model. Built with Rust and Slint.</text>
-  <text x="48" y="92" fill="#ffffff" stroke="#0b1220" stroke-width="1.5" paint-order="stroke" stroke-linejoin="round" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="19">No cloud, no telemetry.</text>
-</svg>

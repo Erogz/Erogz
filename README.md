@@ -1,6 +1,6 @@
 <!-- Başlık -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/hero.svg" width="100%" alt="EROGZ, software developer" />
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/hero.svg" width="100%" alt="EROGZ, software developer. Web, Flutter and Rust. Mods, tools and apps." />
 </p>
 
 <!-- Hakkında -->
@@ -8,22 +8,20 @@
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-about.svg" width="640" alt="About" />
-</p>
+<h2 align="center">👋 About</h2>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/about-text.svg" width="800" alt="I've built web and Windows desktop apps, shipped an Android app, and made quality-of-life mods for Project Zomboid. My main stack is JavaScript/React, Python, Dart/Flutter and Rust. For game work I use Lua on Project Zomboid and Luau on Roblox. I prefer small, configurable tools that solve one problem well. Automotive Technology associate degree; now finishing one in Computer Programming." />
-</p>
+I've built web and Windows desktop apps, shipped an Android app, and made quality-of-life mods for Project Zomboid.
+
+My main stack is JavaScript/React, Python, Dart/Flutter and Rust. For game work I use Lua on Project Zomboid and Luau on Roblox. I prefer small, configurable tools that solve one problem well.
+
+Automotive Technology associate degree; now finishing one in Computer Programming.
 
 <!-- Modlar (scripts/update-mod-stats.mjs tarafından otomatik güncellenir) -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<p align="center">
-  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-mods.svg" width="640" alt="Project Zomboid Mods" /></a>
-</p>
+<h2 align="center">🧟 Project Zomboid Mods</h2>
 
 <p align="center">
   <a href="https://steamcommunity.com/id/ER0GZ"><img src="https://img.shields.io/badge/Steam-ER0GZ-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
@@ -31,13 +29,9 @@
 </p>
 
 <!-- MODS:START -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/tagline-mods.svg" width="800" alt="Small, configurable quality-of-life mods for Build 42" />
-</p>
+<p align="center">Small, configurable quality-of-life mods for Build 42.</p>
 
-<p align="center">
-  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/mods-stats.svg" width="100%" alt="Steam Workshop totals" /></a>
-</p>
+<p align="center"><b>10</b> mods · <b>139K+</b> subscribers · <b>5.1K</b> favorites · <b>162K</b> visits</p>
 
 <table>
   <tr>
@@ -89,12 +83,10 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-drivarc.svg" width="640" alt="Drivarc" />
-</p>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/drivarc-logo.png" width="28" alt="" /> Drivarc</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/drivarc-text.svg" width="800" alt="Drivarc is a Flutter app for tracking fuel, maintenance and vehicle expenses. Offline-first, with OCR receipt scanning, encrypted backup and Material 3. Published on Google Play." />
+  A Flutter app for tracking fuel, maintenance and vehicle expenses. Offline-first, with OCR receipt scanning, encrypted backup and Material 3. Published on Google Play.
 </p>
 
 <p align="center">
@@ -106,12 +98,10 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/Erogz/CommitQuill"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-commitquill.svg" width="640" alt="CommitQuill" /></a>
-</p>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/CommitQuill/main/docs/logo.png" width="28" alt="" /> CommitQuill</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/commitquill-text.svg" width="800" alt="A small Windows tray app that writes Conventional Commits from your git diff, using a local Ollama model. Built with Rust and Slint. No cloud, no telemetry." />
+  A small Windows tray app that writes Conventional Commits from your git diff, using a local Ollama model. Built with Rust and Slint. No cloud, no telemetry.
 </p>
 
 <p align="center">
@@ -129,9 +119,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/Erogz/Skills"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-skills.svg" width="640" alt="Agent Skills" /></a>
-</p>
+<h2 align="center">🧠 Agent Skills</h2>
 
 <p align="center">
   <a href="https://github.com/Erogz/Skills">
@@ -140,7 +128,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/skills-text.svg" width="800" alt="Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. Four reviews: usability, accessibility, Core Web Vitals and interface copy. One router skill picks the right one for the task." />
+  Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. Four reviews: usability, accessibility, Core Web Vitals and interface copy. One router skill picks the right one for the task.
 </p>
 
 <p align="center">
@@ -151,12 +139,14 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
+<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/OpenFrontIO-TroopTiming/main/assets/TroopTimingNoBackground.svg" width="28" alt="" /> OpenFront Troop Timing</h2>
+
 <p align="center">
-  <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-openfront.svg" width="640" alt="OpenFront Troop Timing" /></a>
+  A Tampermonkey userscript that overlays real-time troop timing on <a href="https://openfront.io/">OpenFront.io</a>. It only reads and visualizes existing game data and never acts for the player.
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/openfront-text.svg" width="800" alt="A Tampermonkey userscript that overlays real-time troop timing on OpenFront.io. It only reads and visualizes existing game data and never acts for the player. The game's developer reviewed it and confirmed it was allowed. That Reddit comment has since been deleted. The screenshot is the only record left." />
+  The game's developer reviewed it and confirmed it was allowed. That Reddit comment has since been deleted. The <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming/blob/main/assets/DeveloperAnswered.png">screenshot</a> is the only record left.
 </p>
 
 <p align="center">
@@ -180,9 +170,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-techs.svg" width="640" alt="Techs" />
-</p>
+<h2 align="center">🛠️ Techs</h2>
 
 <p align="left">
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -205,9 +193,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/Erogz"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-streak.svg" width="640" alt="GitHub Streak" /></a>
-</p>
+<h2 align="center">📊 GitHub Streak</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Erogz&theme=dark" height="170" alt="GitHub streak" />
