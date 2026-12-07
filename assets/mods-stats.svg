@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 140" width="1000" height="140" role="img" aria-label="10 mods, 139K+ subscribers, 5.1K favorites, 162K visits">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect x="250" y="40" width="1" height="64" fill="#0d9488" opacity="0.22"/>
+  <rect x="500" y="40" width="1" height="64" fill="#0d9488" opacity="0.22"/>
+  <rect x="750" y="40" width="1" height="64" fill="#0d9488" opacity="0.22"/>
+  <text x="125" y="70" text-anchor="middle" fill="url(#g)" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="46" font-weight="800">10</text>
+  <text x="125" y="98" text-anchor="middle" fill="#64748b" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" font-weight="600" letter-spacing="2.4">MODS</text>
+  <text x="375" y="70" text-anchor="middle" fill="url(#g)" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="46" font-weight="800">139K+</text>
+  <text x="375" y="98" text-anchor="middle" fill="#64748b" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" font-weight="600" letter-spacing="2.4">SUBSCRIBERS</text>
+  <text x="625" y="70" text-anchor="middle" fill="url(#g)" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="46" font-weight="800">5.1K</text>
+  <text x="625" y="98" text-anchor="middle" fill="#64748b" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" font-weight="600" letter-spacing="2.4">FAVORITES</text>
+  <text x="875" y="70" text-anchor="middle" fill="url(#g)" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="46" font-weight="800">162K</text>
+  <text x="875" y="98" text-anchor="middle" fill="#64748b" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" font-weight="600" letter-spacing="2.4">VISITS</text>
+</svg>

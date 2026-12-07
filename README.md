@@ -1,19 +1,16 @@
 <!-- Başlık -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=EROGZ&fontSize=100" />
-</p>
-
-<p align="center">
-  Frontend &amp; Flutter developer · Project Zomboid modder
-</p>
-
-<p align="center">
-  <a href="https://steamcommunity.com/id/ER0GZ"><img src="https://img.shields.io/badge/Steam-ER0GZ-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
-  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://img.shields.io/badge/Workshop-Mods-66c0f4?style=for-the-badge&logo=steam&logoColor=white" alt="Steam Workshop" /></a>
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/hero.svg" width="100%" alt="EROGZ, Project Zomboid modder and developer" />
 </p>
 
 <!-- Hakkında -->
-## 👋 About
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-about.svg" width="640" alt="About" />
+</p>
 
 I've built web, Flutter and Windows desktop apps, and quality-of-life mods for Project Zomboid.
 
@@ -22,10 +19,25 @@ My main stack is JavaScript/React, Python, Dart/Flutter and Rust. For game work 
 Automotive Technology associate degree; now finishing one in Computer Programming.
 
 <!-- Modlar (scripts/update-mod-stats.mjs tarafından otomatik güncellenir) -->
-## 🧟 Project Zomboid Mods
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-mods.svg" width="640" alt="Project Zomboid Mods" />
+</p>
+
+<p align="center">
+  <a href="https://steamcommunity.com/id/ER0GZ"><img src="https://img.shields.io/badge/Steam-ER0GZ-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
+  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://img.shields.io/badge/Workshop-Mods-66c0f4?style=for-the-badge&logo=steam&logoColor=white" alt="Steam Workshop" /></a>
+</p>
 
 <!-- MODS:START -->
-Small, configurable quality-of-life mods for Build 42. **10 mods**, **139K+ active subscriptions**, **5.1K favorites**, **162K workshop visits**.
+Small, configurable quality-of-life mods for Build 42.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/mods-stats.svg" width="100%" alt="Steam Workshop totals" />
+</p>
 
 <table>
   <tr>
@@ -33,19 +45,19 @@ Small, configurable quality-of-life mods for Build 42. **10 mods**, **139K+ acti
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095"><img src="https://images.steamusercontent.com/ugc/16154868847631558754/649BF8F3463C231C088BB1DDBB3AC0C39228930B/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better Corpse Burning" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095">Better Corpse Burning</a></b><br />
       <sub>Light one corpse and the whole pile follows. No gasoline needed.</sub><br />
-      <sub><b>66K</b> subscribers</sub>
+      <sub><b>66.1K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457"><img src="https://images.steamusercontent.com/ugc/12401381777667506396/72C2B2A8749335E22FCCB86D3CDDCF47AFC6B63E/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better World Map" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457">Better World Map</a></b><br />
       <sub>Point-of-interest labels that only reveal what you have explored.</sub><br />
-      <sub><b>44.2K</b> subscribers</sub>
+      <sub><b>44.3K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454"><img src="https://images.steamusercontent.com/ugc/17563104581418195559/2BC9C0778F0F7BBBB525517EA196190A591E23D2/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Realistic Recipes" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454">Realistic Recipes</a></b><br />
       <sub>176 recipes for the items vanilla forgot to make craftable.</sub><br />
-      <sub><b>20.5K</b> subscribers</sub>
+      <sub><b>20.6K</b> subscribers</sub>
     </td>
   </tr>
 </table>
@@ -59,7 +71,13 @@ Also on the Workshop: [All Crayons](https://steamcommunity.com/sharedfiles/filed
 <sub>Workshop numbers refresh automatically on the 1st of each month.</sub>
 <!-- MODS:END -->
 
-## 🎥 Featured on YouTube
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-youtube.svg" width="640" alt="Featured on YouTube" />
+</p>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE">
@@ -71,7 +89,13 @@ Also on the Workshop: [All Crayons](https://steamcommunity.com/sharedfiles/filed
   <sub>Code Smith compared Better Corpse Burning with the vanilla corpse burn.</sub>
 </p>
 
-## <img src="https://raw.githubusercontent.com/Erogz/CommitQuill/main/docs/logo.png" width="30" alt="CommitQuill logo" /> CommitQuill
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-commitquill.svg" width="640" alt="CommitQuill" />
+</p>
 
 A small Windows tray app that writes Conventional Commits from your git diff, using a local Ollama model. Built with Rust and Slint. No cloud, no telemetry.
 
@@ -86,7 +110,33 @@ A small Windows tray app that writes Conventional Commits from your git diff, us
   <a href="https://github.com/Erogz/CommitQuill/releases">Download</a>
 </p>
 
-## <img src="https://raw.githubusercontent.com/Erogz/OpenFrontIO-TroopTiming/main/assets/TroopTimingNoBackground.svg" width="30" alt="Troop Timing logo" /> OpenFront Troop Timing
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-skills.svg" width="640" alt="Agent Skills" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Erogz/Skills">
+    <img src="https://raw.githubusercontent.com/Erogz/Skills/main/assets/banner.svg" width="100%" alt="Skills by Erogz" />
+  </a>
+</p>
+
+Small, focused agent skills, scanned with NVIDIA SkillSpector before they ship. The first one is a severity-rated usability review against Nielsen's 10 heuristics.
+
+<p align="center">
+  <a href="https://github.com/Erogz/Skills">GitHub</a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-openfront.svg" width="640" alt="OpenFront Troop Timing" />
+</p>
 
 A Tampermonkey userscript that overlays real-time troop timing on [OpenFront.io](https://openfront.io/). It only reads and visualizes existing game data and never acts for the player.
 
@@ -109,7 +159,13 @@ The game's developer reviewed it and confirmed it was allowed. That Reddit comme
 </p>
 
 <!-- Yetenekler -->
-## 🛠️ Techs
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-techs.svg" width="640" alt="Techs" />
+</p>
 
 <p align="left">
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -128,7 +184,13 @@ The game's developer reviewed it and confirmed it was allowed. That Reddit comme
 </p>
 
 <!-- İstatistik Grubu -->
-## 📊 GitHub Streak
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/section-streak.svg" width="640" alt="GitHub Streak" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Erogz&theme=dark" height="170" alt="GitHub streak" />

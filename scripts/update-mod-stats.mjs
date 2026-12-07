@@ -10,6 +10,7 @@ const START = "<!-- MODS:START -->";
 const END = "<!-- MODS:END -->";
 const COLLECTION_URL =
   "https://steamcommunity.com/workshop/filedetails/?id=3794378049";
+const STATS_SVG_URL = new URL("../assets/mods-stats.svg", import.meta.url);
 const GREASYFORK_URL = "https://greasyfork.org/scripts/580709.json";
 const INSTALLS_START = "<!-- INSTALLS:START -->";
 const INSTALLS_END = "<!-- INSTALLS:END -->";
@@ -99,18 +100,15 @@ async function fetchStats() {
 function render(mods, eol) {
   const featured = mods.filter((m) => m.featured);
   const others = mods.filter((m) => !m.featured);
-  const totalSubs = mods.reduce((sum, m) => sum + m.subs, 0);
-  const totalFavs = mods.reduce((sum, m) => sum + m.favs, 0);
-  const totalViews = mods.reduce((sum, m) => sum + m.views, 0);
   const lines = [];
 
+  lines.push("Small, configurable quality-of-life mods for Build 42.");
+  lines.push("");
+  lines.push('<p align="center">');
   lines.push(
-    `Small, configurable quality-of-life mods for Build 42. **${mods.length} mods**, **${Math.floor(
-      totalSubs / 1000,
-    )}K+ active subscriptions**, **${compact(totalFavs)} favorites**, **${compact(
-      totalViews,
-    )} workshop visits**.`,
+    '  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/mods-stats.svg" width="100%" alt="Steam Workshop totals" />',
   );
+  lines.push("</p>");
   lines.push("");
   lines.push("<table>");
   lines.push("  <tr>");
@@ -148,6 +146,46 @@ function render(mods, eol) {
   );
 
   return lines.join(eol);
+}
+
+function renderStatsSvg(mods) {
+  const totalSubs = mods.reduce((sum, m) => sum + m.subs, 0);
+  const totalFavs = mods.reduce((sum, m) => sum + m.favs, 0);
+  const totalViews = mods.reduce((sum, m) => sum + m.views, 0);
+  const stats = [
+    [String(mods.length), "MODS"],
+    [`${Math.floor(totalSubs / 1000)}K+`, "SUBSCRIBERS"],
+    [compact(totalFavs), "FAVORITES"],
+    [compact(totalViews), "VISITS"],
+  ];
+  const font = "Inter,'Segoe UI',system-ui,-apple-system,sans-serif";
+  const cols = stats
+    .map(([value, label], i) => {
+      const x = 125 + i * 250;
+      return `  <text x="${x}" y="70" text-anchor="middle" fill="url(#g)" font-family="${font}" font-size="46" font-weight="800">${value}</text>
+  <text x="${x}" y="98" text-anchor="middle" fill="#64748b" font-family="${font}" font-size="12" font-weight="600" letter-spacing="2.4">${label}</text>`;
+    })
+    .join("\n");
+  const seps = [250, 500, 750]
+    .map(
+      (x) =>
+        `  <rect x="${x}" y="40" width="1" height="64" fill="#0d9488" opacity="0.22"/>`,
+    )
+    .join("\n");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 140" width="1000" height="140" role="img" aria-label="${stats
+    .map(([value, label]) => `${value} ${label.toLowerCase()}`)
+    .join(", ")}">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+${seps}
+${cols}
+</svg>
+`;
 }
 
 // AGENTS.md is gitignored, so in CI this is a no-op.
@@ -200,6 +238,7 @@ async function main() {
 
   const mods = await fetchStats();
   await stampAgentsDate();
+  await writeFile(STATS_SVG_URL, renderStatsSvg(mods));
   const eol = readme.includes("\r\n") ? "\r\n" : "\n";
   const block = render(mods, eol);
   let next =
