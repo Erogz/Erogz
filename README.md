@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/about-text.svg" width="800" alt="I've built web, Flutter and Windows desktop apps, and quality-of-life mods for Project Zomboid. My main stack is JavaScript/React, Python, Dart/Flutter and Rust. For game work I use Lua on Project Zomboid and Luau on Roblox. I prefer small, configurable tools that solve one problem well. Automotive Technology associate degree; now finishing one in Computer Programming." />
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/about-text.svg" width="800" alt="I've built web and Windows desktop apps, shipped an Android app, and made quality-of-life mods for Project Zomboid. My main stack is JavaScript/React, Python, Dart/Flutter and Rust. For game work I use Lua on Project Zomboid and Luau on Roblox. I prefer small, configurable tools that solve one problem well. Automotive Technology associate degree; now finishing one in Computer Programming." />
 </p>
 
 <!-- Modlar (scripts/update-mod-stats.mjs tarafından otomatik güncellenir) -->
