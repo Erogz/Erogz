@@ -10,7 +10,7 @@
 
 <h2 align="center">👋 About</h2>
 
-I've built web and Windows desktop apps, shipped an Android app, and made quality-of-life mods for Project Zomboid.
+I've built web and desktop apps, shipped an Android app, and made quality-of-life mods for Project Zomboid.
 
 My main stack is JavaScript/React, Python, Dart/Flutter and Rust. For game work I use Lua on Project Zomboid and Luau on Roblox. I prefer small, configurable tools that solve one problem well.
 
@@ -39,19 +39,19 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095"><img src="https://images.steamusercontent.com/ugc/16154868847631558754/649BF8F3463C231C088BB1DDBB3AC0C39228930B/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better Corpse Burning" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095">Better Corpse Burning</a></b><br />
       <sub>Light one corpse and the whole pile follows. No gasoline needed.</sub><br />
-      <sub><b>66.1K</b> subscribers</sub>
+      <sub><b>66.2K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457"><img src="https://images.steamusercontent.com/ugc/12401381777667506396/72C2B2A8749335E22FCCB86D3CDDCF47AFC6B63E/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better World Map" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457">Better World Map</a></b><br />
       <sub>Point-of-interest labels that only reveal what you have explored.</sub><br />
-      <sub><b>44.3K</b> subscribers</sub>
+      <sub><b>44.4K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454"><img src="https://images.steamusercontent.com/ugc/17563104581418195559/2BC9C0778F0F7BBBB525517EA196190A591E23D2/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Realistic Recipes" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454">Realistic Recipes</a></b><br />
       <sub>176 recipes for the items vanilla forgot to make craftable.</sub><br />
-      <sub><b>20.6K</b> subscribers</sub>
+      <sub><b>20.7K</b> subscribers</sub>
     </td>
   </tr>
 </table>
@@ -101,16 +101,17 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 <h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/CommitQuill/main/docs/logo.png" width="28" alt="" /> CommitQuill</h2>
 
 <p align="center">
-  A small Windows tray app that writes Conventional Commits from your git diff, using a local model server. Built with Rust and Slint. No cloud, no telemetry.
+  A small native tray app for Windows and Linux that writes Conventional Commits from your git diff, using a local model server. Built with Rust and Slint. Local inference, no telemetry, and it never commits or pushes.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Erogz/CommitQuill">
+  <a href="https://erogz.github.io/CommitQuill/">
     <img src="https://raw.githubusercontent.com/Erogz/CommitQuill/main/docs/screenshot.png" width="680" alt="CommitQuill panel with a generated commit message" />
   </a>
 </p>
 
 <p align="center">
+  <a href="https://erogz.github.io/CommitQuill/">Website</a> ·
   <a href="https://github.com/Erogz/CommitQuill">GitHub</a> ·
   <a href="https://github.com/Erogz/CommitQuill/releases">Download</a>
 </p>
@@ -182,6 +183,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
 <!-- İstatistik Grubu -->
