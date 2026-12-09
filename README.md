@@ -1,6 +1,6 @@
 <!-- Başlık -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/hero.svg" width="100%" alt="EROGZ. Web, Flutter and Rust. Mods, tools and apps." />
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/hero.svg" width="100%" alt="EROGZ. Web, Flutter, Rust and C#. Mods, tools and apps." />
 </p>
 
 <!-- Hakkında -->
@@ -12,7 +12,7 @@
 
 I've built web and desktop apps, shipped an Android app, and made quality-of-life mods for Project Zomboid.
 
-My main stack is JavaScript/React, Python, Dart/Flutter and Rust. For game work I use Lua on Project Zomboid and Luau on Roblox. I prefer small, configurable tools that solve one problem well.
+My main stack is JavaScript/React, Python, Dart/Flutter, Rust and C#. For game work I use Lua on Project Zomboid and Luau on Roblox. I prefer small, configurable tools that solve one problem well.
 
 Automotive Technology associate degree; now finishing one in Computer Programming.
 
@@ -31,7 +31,7 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 <!-- MODS:START -->
 <p align="center">Small, configurable quality-of-life mods for Build 42.</p>
 
-<p align="center"><b>10</b> mods · <b>139K+</b> subscribers · <b>162K</b> visits · <b>86%</b> of visitors subscribe · <b>5.1K</b> favorites</p>
+<p align="center"><b>10</b> mods · <b>142K+</b> subscribers · <b>163K</b> visits · <b>87%</b> of visitors subscribe · <b>5.2K</b> favorites</p>
 
 <table>
   <tr>
@@ -39,19 +39,19 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095"><img src="https://images.steamusercontent.com/ugc/16154868847631558754/649BF8F3463C231C088BB1DDBB3AC0C39228930B/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better Corpse Burning" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095">Better Corpse Burning</a></b><br />
       <sub>Light one corpse and the whole pile follows. No gasoline needed.</sub><br />
-      <sub><b>66.2K</b> subscribers</sub>
+      <sub><b>67.1K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457"><img src="https://images.steamusercontent.com/ugc/12401381777667506396/72C2B2A8749335E22FCCB86D3CDDCF47AFC6B63E/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better World Map" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457">Better World Map</a></b><br />
       <sub>Point-of-interest labels that only reveal what you have explored.</sub><br />
-      <sub><b>44.4K</b> subscribers</sub>
+      <sub><b>44.8K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454"><img src="https://images.steamusercontent.com/ugc/17563104581418195559/2BC9C0778F0F7BBBB525517EA196190A591E23D2/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Realistic Recipes" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454">Realistic Recipes</a></b><br />
       <sub>176 recipes for the items vanilla forgot to make craftable.</sub><br />
-      <sub><b>20.7K</b> subscribers</sub>
+      <sub><b>21.7K</b> subscribers</sub>
     </td>
   </tr>
 </table>
@@ -112,8 +112,31 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 
 <p align="center">
   <a href="https://erogz.github.io/CommitQuill/">Website</a> ·
+  <a href="https://apps.microsoft.com/detail/9NF2CWT604ZB">Microsoft Store</a> ·
   <a href="https://github.com/Erogz/CommitQuill">GitHub</a> ·
   <a href="https://github.com/Erogz/CommitQuill/releases">Download</a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz-Debloater/main/assets/branding/logo.png" width="28" alt="" /> Erogz Debloater</h2>
+
+<p align="center">
+  A portable Windows 11 debloater with no installer, a dry-run plan, a restore point and an undo journal. 79 tweaks, each with an evidence level and a per-tweak revert. Built with C# and WinUI 3.
+</p>
+
+<p align="center">
+  <a href="https://erogz.github.io/Erogz-Debloater/">
+    <img src="https://raw.githubusercontent.com/Erogz/Erogz-Debloater/main/docs/screenshot.png" width="680" alt="Erogz Debloater: search, sections, recommended badges, risk labels" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://erogz.github.io/Erogz-Debloater/">Website</a> ·
+  <a href="https://github.com/Erogz/Erogz-Debloater">GitHub</a> ·
+  <a href="https://github.com/Erogz/Erogz-Debloater/releases">Download</a>
 </p>
 
 <p align="center">
@@ -176,6 +199,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Slint-2379F4?style=for-the-badge&logo=slint&logoColor=white" alt="Slint" />
