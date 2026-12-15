@@ -31,7 +31,7 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 <!-- MODS:START -->
 <p align="center">Small, configurable quality-of-life mods for Build 42.</p>
 
-<p align="center"><b>10</b> mods · <b>142K+</b> subscribers · <b>163K</b> visits · <b>87%</b> of visitors subscribe · <b>5.2K</b> favorites</p>
+<p align="center"><b>10</b> mods · <b>149K+</b> subscribers · <b>168K</b> visits · <b>89%</b> of visitors subscribe · <b>5.3K</b> favorites</p>
 
 <table>
   <tr>
@@ -39,19 +39,19 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095"><img src="https://images.steamusercontent.com/ugc/16154868847631558754/649BF8F3463C231C088BB1DDBB3AC0C39228930B/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better Corpse Burning" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095">Better Corpse Burning</a></b><br />
       <sub>Light one corpse and the whole pile follows. No gasoline needed.</sub><br />
-      <sub><b>67.1K</b> subscribers</sub>
+      <sub><b>70.1K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457"><img src="https://images.steamusercontent.com/ugc/12401381777667506396/72C2B2A8749335E22FCCB86D3CDDCF47AFC6B63E/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better World Map" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457">Better World Map</a></b><br />
       <sub>Point-of-interest labels that only reveal what you have explored.</sub><br />
-      <sub><b>44.8K</b> subscribers</sub>
+      <sub><b>46.4K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454"><img src="https://images.steamusercontent.com/ugc/17563104581418195559/2BC9C0778F0F7BBBB525517EA196190A591E23D2/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Realistic Recipes" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454">Realistic Recipes</a></b><br />
       <sub>176 recipes for the items vanilla forgot to make craftable.</sub><br />
-      <sub><b>21.7K</b> subscribers</sub>
+      <sub><b>24.8K</b> subscribers</sub>
     </td>
   </tr>
 </table>
@@ -124,7 +124,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 <h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz-Debloater/main/assets/branding/logo.png" width="28" alt="" /> Erogz Debloater</h2>
 
 <p align="center">
-  A portable Windows 11 debloater with no installer, a dry-run plan, a restore point and an undo journal. 79 tweaks, each with an evidence level and a per-tweak revert. Built with C# and WinUI 3.
+  A portable Windows 11 debloater with a dry-run plan, a restore point and an undo journal. 90 tweaks, each with an evidence level and a per-tweak revert. Built with C# and WinUI 3.
 </p>
 
 <p align="center">
@@ -152,6 +152,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 </p>
 
 <p align="center">
+  <a href="https://erogz.github.io/Skills/">Website</a> ·
   <a href="https://github.com/Erogz/Skills">GitHub</a>
 </p>
 
@@ -182,7 +183,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming">GitHub</a> ·
   <a href="https://greasyfork.org/scripts/580709-openfrontio-trooptiming">GreasyFork</a> ·
   <a href="https://openuserjs.org/scripts/Erogz/OpenFrontIO-TroopTiming">OpenUserJS</a><br />
-  <!-- INSTALLS:START --><sub><b>402</b> installs on GreasyFork</sub><!-- INSTALLS:END -->
+  <!-- INSTALLS:START --><sub><b>405</b> installs on GreasyFork</sub><!-- INSTALLS:END -->
 </p>
 
 <!-- Yetenekler -->
