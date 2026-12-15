@@ -48,6 +48,8 @@ const MODS = [
 const itemUrl = (id) => `https://steamcommunity.com/sharedfiles/filedetails/?id=${id}`;
 const thumbUrl = (url) =>
   `${url}?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true`;
+const icon = (name) =>
+  `<img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/${name}.svg" width="20" alt="" align="texttop" />`;
 
 function compact(n) {
   if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`;
@@ -110,11 +112,15 @@ function render(mods, eol) {
   );
   lines.push("");
   lines.push(
-    `<p align="center"><b>${mods.length}</b> mods · <b>${Math.floor(
-      totalSubs / 1000,
-    )}K+</b> subscribers · <b>${compact(totalViews)}</b> visits · <b>${conversion}%</b> of visitors subscribe · <b>${compact(
-      totalFavs,
-    )}</b> favorites</p>`,
+    `<p align="center">${icon("mods-count")} <b>${mods.length}</b> mods · ${icon(
+      "subscribers",
+    )} <b>${Math.floor(totalSubs / 1000)}K+</b> subscribers · ${icon(
+      "visits",
+    )} <b>${compact(totalViews)}</b> visits · ${icon(
+      "conversion",
+    )} <b>${conversion}%</b> of visitors subscribe · ${icon(
+      "favorites",
+    )} <b>${compact(totalFavs)}</b> favorites</p>`,
   );
   lines.push("");
   lines.push("<table>");
@@ -152,13 +158,13 @@ function render(mods, eol) {
   lines.push("");
   lines.push('<p align="center">');
   lines.push(
-    `  <a href="${COLLECTION_URL}"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/browse.svg" width="20" alt="" align="texttop" /> <b>Browse all ${mods.length} mods →</b></a>`,
+    `  <a href="${COLLECTION_URL}">${icon("browse")} <b>Browse all ${mods.length} mods →</b></a>`,
   );
   lines.push("</p>");
   lines.push("");
   lines.push('<p align="center">');
   lines.push(
-    `  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/steam.svg" width="20" alt="" align="texttop" /> Also on the Workshop: ${others
+    `  ${icon("steam")} Also on the Workshop: ${others
       .map((m) => `<a href="${itemUrl(m.id)}">${m.name}</a>`)
       .join(" · ")}`,
   );

@@ -31,7 +31,7 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 <!-- MODS:START -->
 <p align="center">Small, configurable quality-of-life mods for Build 42.</p>
 
-<p align="center"><b>10</b> mods · <b>150K+</b> subscribers · <b>168K</b> visits · <b>89%</b> of visitors subscribe · <b>5.3K</b> favorites</p>
+<p align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/mods-count.svg" width="20" alt="" align="texttop" /> <b>10</b> mods · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="20" alt="" align="texttop" /> <b>150K+</b> subscribers · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/visits.svg" width="20" alt="" align="texttop" /> <b>168K</b> visits · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/conversion.svg" width="20" alt="" align="texttop" /> <b>89%</b> of visitors subscribe · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/favorites.svg" width="20" alt="" align="texttop" /> <b>5.3K</b> favorites</p>
 
 <table>
   <tr>
