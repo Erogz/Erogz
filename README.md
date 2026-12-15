@@ -8,7 +8,7 @@
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/about.svg" width="28" alt="" /> About</h2>
+<h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/about.svg" width="28" alt="" align="top" /></sub> About</h2>
 
 I've built web and desktop apps, shipped an Android app, and made quality-of-life mods for Project Zomboid.
 
@@ -21,7 +21,7 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/mods.svg" width="28" alt="" /> Project Zomboid Mods</h2>
+<h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/mods.svg" width="28" alt="" align="top" /></sub> Project Zomboid Mods</h2>
 
 <p align="center">
   <a href="https://steamcommunity.com/id/ER0GZ"><img src="https://img.shields.io/badge/Steam-ER0GZ-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
@@ -67,11 +67,11 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 </p>
 
 <p align="center">
-  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><b>Browse all 10 mods →</b></a>
+  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/browse.svg" width="20" alt="" align="texttop" /> <b>Browse all 10 mods →</b></a>
 </p>
 
 <p align="center">
-Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3791212955">All Crayons</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3791681525">More Sheet Recipes</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3792437164">Kentucky Occupations and Traits</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3793095470">Metal Barrel Rain Collector</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3793432995">Fish Guts Bait</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3796018564">Numeric Condition</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3796005988">Uncapped FPS</a>
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/steam.svg" width="20" alt="" align="texttop" /> Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3791212955">All Crayons</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3791681525">More Sheet Recipes</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3792437164">Kentucky Occupations and Traits</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3793095470">Metal Barrel Rain Collector</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3793432995">Fish Guts Bait</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3796018564">Numeric Condition</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3796005988">Uncapped FPS</a>
 </p>
 
 <p align="center">
@@ -83,7 +83,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/drivarc-logo.png" width="28" alt="" /> Drivarc</h2>
+<h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/drivarc-logo.png" width="28" alt="" align="top" /></sub> Drivarc</h2>
 
 <p align="center">
   A Flutter app for tracking fuel, maintenance and vehicle expenses. Offline-first, with OCR receipt scanning, encrypted backup and Material 3.
@@ -98,7 +98,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/CommitQuill/main/docs/logo.png" width="28" alt="" /> CommitQuill</h2>
+<h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/CommitQuill/main/docs/logo.png" width="28" alt="" align="top" /></sub> CommitQuill</h2>
 
 <p align="center">
   A small native tray app for Windows and Linux that writes Conventional Commits from your git diff, using a local model server. Built with Rust and Slint. Local inference, no telemetry, and it never commits or pushes.
@@ -107,17 +107,17 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
 https://github.com/user-attachments/assets/74d1bead-f45f-44dd-a97a-e936be146600
 
 <p align="center">
-  <a href="https://erogz.github.io/CommitQuill/">Website</a> ·
-  <a href="https://apps.microsoft.com/detail/9NF2CWT604ZB">Microsoft Store</a> ·
-  <a href="https://github.com/Erogz/CommitQuill">GitHub</a> ·
-  <a href="https://github.com/Erogz/CommitQuill/releases">Download</a>
+  <a href="https://erogz.github.io/CommitQuill/"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/website.svg" width="20" alt="" align="texttop" /> Website</a> ·
+  <a href="https://apps.microsoft.com/detail/9NF2CWT604ZB"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/store.svg" width="20" alt="" align="texttop" /> Microsoft Store</a> ·
+  <a href="https://github.com/Erogz/CommitQuill"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/github.svg" width="20" alt="" align="texttop" /> GitHub</a> ·
+  <a href="https://github.com/Erogz/CommitQuill/releases"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/download.svg" width="20" alt="" align="texttop" /> Download</a>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz-Debloater/main/assets/branding/logo.png" width="28" alt="" /> Erogz Debloater</h2>
+<h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/Erogz-Debloater/main/assets/branding/logo.png" width="28" alt="" align="top" /></sub> Erogz Debloater</h2>
 
 <p align="center">
   A portable Windows 11 debloater with a dry-run plan, a restore point and an undo journal. 90 tweaks, each with an evidence level and a per-tweak revert. Built with C# and WinUI 3.
@@ -126,29 +126,29 @@ https://github.com/user-attachments/assets/74d1bead-f45f-44dd-a97a-e936be146600
 https://github.com/user-attachments/assets/55932bfd-65bf-4081-935f-9219e2bab806
 
 <p align="center">
-  <a href="https://erogz.github.io/Erogz-Debloater/">Website</a> ·
-  <a href="https://github.com/Erogz/Erogz-Debloater">GitHub</a> ·
-  <a href="https://github.com/Erogz/Erogz-Debloater/releases">Download</a>
+  <a href="https://erogz.github.io/Erogz-Debloater/"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/website.svg" width="20" alt="" align="texttop" /> Website</a> ·
+  <a href="https://github.com/Erogz/Erogz-Debloater"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/github.svg" width="20" alt="" align="texttop" /> GitHub</a> ·
+  <a href="https://github.com/Erogz/Erogz-Debloater/releases"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/download.svg" width="20" alt="" align="texttop" /> Download</a>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/skills.svg" width="28" alt="" /> Agent Skills</h2>
+<h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/skills.svg" width="28" alt="" align="top" /></sub> Agent Skills</h2>
 
 https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
 
 <p align="center">
-  <a href="https://erogz.github.io/Skills/">Website</a> ·
-  <a href="https://github.com/Erogz/Skills">GitHub</a>
+  <a href="https://erogz.github.io/Skills/"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/website.svg" width="20" alt="" align="texttop" /> Website</a> ·
+  <a href="https://github.com/Erogz/Skills"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/github.svg" width="20" alt="" align="texttop" /> GitHub</a>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/OpenFrontIO-TroopTiming/main/assets/TroopTimingNoBackground.svg" width="28" alt="" /> OpenFront Troop Timing</h2>
+<h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/OpenFrontIO-TroopTiming/main/assets/TroopTimingNoBackground.svg" width="28" alt="" align="top" /></sub> OpenFront Troop Timing</h2>
 
 <p align="center">
   A Tampermonkey userscript that overlays real-time troop timing on <a href="https://openfront.io/">OpenFront.io</a>. It only reads and visualizes existing game data and never acts for the player.
@@ -168,9 +168,10 @@ https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
 </p>
 
 <p align="center">
-  <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming">GitHub</a> ·
-  <a href="https://greasyfork.org/scripts/580709-openfrontio-trooptiming">GreasyFork</a> ·
-  <a href="https://openuserjs.org/scripts/Erogz/OpenFrontIO-TroopTiming">OpenUserJS</a><br />
+  <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/github.svg" width="20" alt="" align="texttop" /> GitHub</a> ·
+  <a href="https://greasyfork.org/scripts/580709-openfrontio-trooptiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/greasyfork.svg" width="20" alt="" align="texttop" /> GreasyFork</a> ·
+  <a href="https://openuserjs.org/scripts/Erogz/OpenFrontIO-TroopTiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/openuserjs.svg" width="20" alt="" align="texttop" /> OpenUserJS</a> ·
+  <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming/blob/main/assets/DeveloperAnswered.png"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/confirmation.svg" width="20" alt="" align="texttop" /> Confirmation</a><br />
   <!-- INSTALLS:START --><sub><b>405</b> installs on GreasyFork</sub><!-- INSTALLS:END -->
 </p>
 
@@ -179,7 +180,7 @@ https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/techs.svg" width="28" alt="" /> Techs</h2>
+<h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/techs.svg" width="28" alt="" align="top" /></sub> Techs</h2>
 
 <p align="left">
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -204,7 +205,7 @@ https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/streak.svg" width="28" alt="" /> GitHub Streak</h2>
+<h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/streak.svg" width="28" alt="" align="top" /></sub> GitHub Streak</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Erogz&theme=dark" height="170" alt="GitHub streak" />

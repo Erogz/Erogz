@@ -152,13 +152,13 @@ function render(mods, eol) {
   lines.push("");
   lines.push('<p align="center">');
   lines.push(
-    `  <a href="${COLLECTION_URL}"><b>Browse all ${mods.length} mods →</b></a>`,
+    `  <a href="${COLLECTION_URL}"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/browse.svg" width="20" alt="" align="texttop" /> <b>Browse all ${mods.length} mods →</b></a>`,
   );
   lines.push("</p>");
   lines.push("");
   lines.push('<p align="center">');
   lines.push(
-    `Also on the Workshop: ${others
+    `  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/steam.svg" width="20" alt="" align="texttop" /> Also on the Workshop: ${others
       .map((m) => `<a href="${itemUrl(m.id)}">${m.name}</a>`)
       .join(" · ")}`,
   );
