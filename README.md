@@ -8,7 +8,7 @@
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center">👋 About</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/about.svg" width="28" alt="" /> About</h2>
 
 I've built web and desktop apps, shipped an Android app, and made quality-of-life mods for Project Zomboid.
 
@@ -21,7 +21,7 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center">🧟 Project Zomboid Mods</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/mods.svg" width="28" alt="" /> Project Zomboid Mods</h2>
 
 <p align="center">
   <a href="https://steamcommunity.com/id/ER0GZ"><img src="https://img.shields.io/badge/Steam-ER0GZ-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
@@ -31,7 +31,7 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 <!-- MODS:START -->
 <p align="center">Small, configurable quality-of-life mods for Build 42.</p>
 
-<p align="center"><b>10</b> mods · <b>149K+</b> subscribers · <b>168K</b> visits · <b>89%</b> of visitors subscribe · <b>5.3K</b> favorites</p>
+<p align="center"><b>10</b> mods · <b>150K+</b> subscribers · <b>168K</b> visits · <b>89%</b> of visitors subscribe · <b>5.3K</b> favorites</p>
 
 <table>
   <tr>
@@ -39,13 +39,13 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095"><img src="https://images.steamusercontent.com/ugc/16154868847631558754/649BF8F3463C231C088BB1DDBB3AC0C39228930B/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better Corpse Burning" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095">Better Corpse Burning</a></b><br />
       <sub>Light one corpse and the whole pile follows. No gasoline needed.</sub><br />
-      <sub><b>70.1K</b> subscribers</sub>
+      <sub><b>70.2K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457"><img src="https://images.steamusercontent.com/ugc/12401381777667506396/72C2B2A8749335E22FCCB86D3CDDCF47AFC6B63E/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better World Map" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457">Better World Map</a></b><br />
       <sub>Point-of-interest labels that only reveal what you have explored.</sub><br />
-      <sub><b>46.4K</b> subscribers</sub>
+      <sub><b>46.5K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454"><img src="https://images.steamusercontent.com/ugc/17563104581418195559/2BC9C0778F0F7BBBB525517EA196190A591E23D2/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Realistic Recipes" /></a><br />
@@ -104,11 +104,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   A small native tray app for Windows and Linux that writes Conventional Commits from your git diff, using a local model server. Built with Rust and Slint. Local inference, no telemetry, and it never commits or pushes.
 </p>
 
-<p align="center">
-  <a href="https://erogz.github.io/CommitQuill/">
-    <img src="https://raw.githubusercontent.com/Erogz/CommitQuill/main/docs/screenshot.png" width="680" alt="CommitQuill panel with a generated commit message" />
-  </a>
-</p>
+https://github.com/user-attachments/assets/74d1bead-f45f-44dd-a97a-e936be146600
 
 <p align="center">
   <a href="https://erogz.github.io/CommitQuill/">Website</a> ·
@@ -127,11 +123,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   A portable Windows 11 debloater with a dry-run plan, a restore point and an undo journal. 90 tweaks, each with an evidence level and a per-tweak revert. Built with C# and WinUI 3.
 </p>
 
-<p align="center">
-  <a href="https://erogz.github.io/Erogz-Debloater/">
-    <img src="https://raw.githubusercontent.com/Erogz/Erogz-Debloater/main/docs/screenshot.png" width="680" alt="Erogz Debloater: search, sections, recommended badges, risk labels" />
-  </a>
-</p>
+https://github.com/user-attachments/assets/55932bfd-65bf-4081-935f-9219e2bab806
 
 <p align="center">
   <a href="https://erogz.github.io/Erogz-Debloater/">Website</a> ·
@@ -143,13 +135,9 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center">🧠 Agent Skills</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/skills.svg" width="28" alt="" /> Agent Skills</h2>
 
-<p align="center">
-  <a href="https://github.com/Erogz/Skills">
-    <img src="https://raw.githubusercontent.com/Erogz/Skills/main/assets/banner.svg" width="100%" alt="Skills by Erogz" />
-  </a>
-</p>
+https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
 
 <p align="center">
   <a href="https://erogz.github.io/Skills/">Website</a> ·
@@ -191,7 +179,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center">🛠️ Techs</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/techs.svg" width="28" alt="" /> Techs</h2>
 
 <p align="left">
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -216,7 +204,7 @@ Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetail
   <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/divider.svg" width="100%" alt="" />
 </p>
 
-<h2 align="center">📊 GitHub Streak</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/streak.svg" width="28" alt="" /> GitHub Streak</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Erogz&theme=dark" height="170" alt="GitHub streak" />
