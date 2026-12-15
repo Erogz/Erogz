@@ -24,8 +24,8 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 <h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/mods.svg" width="28" alt="" align="top" /></sub> Project Zomboid Mods</h2>
 
 <p align="center">
-  <a href="https://steamcommunity.com/id/ER0GZ"><img src="https://img.shields.io/badge/Steam-ER0GZ-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
-  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://img.shields.io/badge/Workshop-Mods-66c0f4?style=for-the-badge&logo=steam&logoColor=white" alt="Steam Workshop" /></a>
+  <a href="https://steamcommunity.com/id/ER0GZ"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/steam-badge.svg" width="260" alt="Steam profile: ER0GZ" /></a>
+  <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/workshop-badge.svg" width="260" alt="Steam Workshop: Mods" /></a>
 </p>
 
 <!-- MODS:START -->
@@ -107,10 +107,10 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 https://github.com/user-attachments/assets/74d1bead-f45f-44dd-a97a-e936be146600
 
 <p align="center">
-  <a href="https://erogz.github.io/CommitQuill/"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/website.svg" width="20" alt="" align="texttop" /> Website</a> ·
-  <a href="https://apps.microsoft.com/detail/9NF2CWT604ZB"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/store.svg" width="20" alt="" align="texttop" /> Microsoft Store</a> ·
-  <a href="https://github.com/Erogz/CommitQuill"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/github.svg" width="20" alt="" align="texttop" /> GitHub</a> ·
-  <a href="https://github.com/Erogz/CommitQuill/releases"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/download.svg" width="20" alt="" align="texttop" /> Download</a>
+  <a href="https://erogz.github.io/CommitQuill/"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/website-badge.svg" height="48" alt="Website" /></a>
+  <a href="https://apps.microsoft.com/detail/9NF2CWT604ZB"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/microsoft-store-badge.svg" height="48" alt="Microsoft Store" /></a>
+  <a href="https://github.com/Erogz/CommitQuill"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/github-badge.svg" height="48" alt="GitHub" /></a>
+  <a href="https://github.com/Erogz/CommitQuill/releases"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/download-badge.svg" height="48" alt="Download" /></a>
 </p>
 
 <p align="center">
@@ -126,9 +126,9 @@ https://github.com/user-attachments/assets/74d1bead-f45f-44dd-a97a-e936be146600
 https://github.com/user-attachments/assets/55932bfd-65bf-4081-935f-9219e2bab806
 
 <p align="center">
-  <a href="https://erogz.github.io/Erogz-Debloater/"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/website.svg" width="20" alt="" align="texttop" /> Website</a> ·
-  <a href="https://github.com/Erogz/Erogz-Debloater"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/github.svg" width="20" alt="" align="texttop" /> GitHub</a> ·
-  <a href="https://github.com/Erogz/Erogz-Debloater/releases"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/download.svg" width="20" alt="" align="texttop" /> Download</a>
+  <a href="https://erogz.github.io/Erogz-Debloater/"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/website-badge.svg" height="48" alt="Website" /></a>
+  <a href="https://github.com/Erogz/Erogz-Debloater"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/github-badge.svg" height="48" alt="GitHub" /></a>
+  <a href="https://github.com/Erogz/Erogz-Debloater/releases"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/download-badge.svg" height="48" alt="Download" /></a>
 </p>
 
 <p align="center">
@@ -140,8 +140,8 @@ https://github.com/user-attachments/assets/55932bfd-65bf-4081-935f-9219e2bab806
 https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
 
 <p align="center">
-  <a href="https://erogz.github.io/Skills/"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/website.svg" width="20" alt="" align="texttop" /> Website</a> ·
-  <a href="https://github.com/Erogz/Skills"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/github.svg" width="20" alt="" align="texttop" /> GitHub</a>
+  <a href="https://erogz.github.io/Skills/"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/website-badge.svg" height="48" alt="Website" /></a>
+  <a href="https://github.com/Erogz/Skills"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/github-badge.svg" height="48" alt="GitHub" /></a>
 </p>
 
 <p align="center">
@@ -168,10 +168,10 @@ https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
 </p>
 
 <p align="center">
-  <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/github.svg" width="20" alt="" align="texttop" /> GitHub</a> ·
-  <a href="https://greasyfork.org/scripts/580709-openfrontio-trooptiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/greasyfork.svg" width="20" alt="" align="texttop" /> GreasyFork</a> ·
-  <a href="https://openuserjs.org/scripts/Erogz/OpenFrontIO-TroopTiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/openuserjs.svg" width="20" alt="" align="texttop" /> OpenUserJS</a> ·
-  <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming/blob/main/assets/DeveloperAnswered.png"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/confirmation.svg" width="20" alt="" align="texttop" /> Confirmation</a><br />
+  <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/github-badge.svg" height="48" alt="GitHub" /></a>
+  <a href="https://greasyfork.org/scripts/580709-openfrontio-trooptiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/greasyfork-badge.svg" height="48" alt="GreasyFork" /></a>
+  <a href="https://openuserjs.org/scripts/Erogz/OpenFrontIO-TroopTiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/openuserjs-badge.svg" height="48" alt="OpenUserJS" /></a>
+  <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming/blob/main/assets/DeveloperAnswered.png"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/confirmation-badge.svg" height="48" alt="Confirmation" /></a><br />
   <!-- INSTALLS:START --><sub><b>405</b> installs on GreasyFork</sub><!-- INSTALLS:END -->
 </p>
 
@@ -182,22 +182,8 @@ https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
 
 <h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/techs.svg" width="28" alt="" align="top" /></sub> Techs</h2>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Slint-2379F4?style=for-the-badge&logo=slint&logoColor=white" alt="Slint" />
-  <img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=luau&logoColor=white" alt="Luau" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/techs-banner.svg" width="100%" alt="Tech stack: HTML5, CSS, JavaScript, React, Python, Rust, C#, Dart, Flutter, Slint, Luau, Lua, Blender, Ollama, Linux." />
 </p>
 
 <!-- İstatistik Grubu -->
