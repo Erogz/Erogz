@@ -194,5 +194,5 @@ https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
 <h2 align="center"><sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/streak.svg" width="28" alt="" align="top" /></sub> GitHub Streak</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Erogz&theme=dark" height="170" alt="GitHub streak" />
+  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/streak.svg" width="100%" alt="GitHub streak card: current streak, longest streak and the last year of contributions" />
 </p>
