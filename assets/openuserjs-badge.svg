@@ -5,11 +5,11 @@
     .sheen, .rim { opacity: 0; }
     .halo { opacity: .55; }
     @media (prefers-reduced-motion: no-preference) {
-      .halo { animation: halo 4.2s ease-in-out -2.9s infinite; }
-      .badge-icon { animation: iconPulse 4.2s ease-in-out -2.9s infinite; }
-      .chev { animation: chev 2.2s ease-in-out -0.1s infinite; }
-      .rim { animation: rim 4.2s ease-in-out -2.9s infinite; }
-      .sheen { animation: sheen 5.5s cubic-bezier(0.33, 1, 0.68, 1) -0.1s infinite; }
+      .halo { animation: halo 4.2s ease-in-out 0s infinite; }
+      .badge-icon { animation: iconPulse 4.2s ease-in-out 0s infinite; }
+      .chev { animation: chev 2.2s ease-in-out 0s infinite; }
+      .rim { animation: rim 4.2s ease-in-out 0s infinite; }
+      .sheen { animation: sheen 5.5s cubic-bezier(0.33, 1, 0.68, 1) 0s infinite; }
     }
     @keyframes sheen {
       0% { opacity: 0; transform: translateX(0) skewX(-18deg); }

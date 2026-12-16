@@ -55,13 +55,6 @@ def motion_css(sweep, delay, chev_delay):
   </style>"""
 
 
-def phases(name):
-    seed = sum(map(ord, name))
-    delay = -round(((seed % 50) + 1) / 10, 1)
-    chev_delay = -round(((seed % 26) + 1) / 10, 1)
-    return delay, chev_delay
-
-
 TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" role="img" aria-label="{aria}">
   <title>{aria}</title>
 {css}
@@ -142,10 +135,9 @@ ACTION_TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width
 
 def main() -> None:
     for filename, icon, label, value in BADGES:
-        delay, chev_delay = phases(filename)
         svg = TEMPLATE.format(
             aria=escape(f"{label.title()}: {value}"),
-            css=motion_css(400, delay, chev_delay),
+            css=motion_css(400, 0, 0),
             icon=ICONS[icon],
             label=escape(label),
             value=escape(value),
@@ -156,12 +148,11 @@ def main() -> None:
     link_icons = run_path(str(Path(__file__).with_name("generate-icons.py")))["LINK_ICONS"]
     for filename, icon, label in ACTION_BADGES:
         width = max(136, 86 + round(len(label) * 8.4))
-        delay, chev_delay = phases(filename)
         svg = ACTION_TEMPLATE.format(
             width=width,
             inner=width - 1,
             rim=width - 2,
-            css=motion_css(width + 150, delay, chev_delay),
+            css=motion_css(width + 150, 0, 0),
             label=escape(label),
             icon=link_icons[icon].strip(),
             chevron=width - 23,
