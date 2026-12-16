@@ -105,7 +105,153 @@ LINK_ICONS = {
 """,
 }
 
+# Per-icon idle motion; None leaves the icon still and lets its parts move.
+MOTION = {
+    "about": "float",
+    "mods": "swing",
+    "skills": "twinkle",
+    "techs": "float",
+    "streak": "breathe",
+    "browse": None,
+    "website": "breathe",
+    "store": "swing",
+    "github": "breathe",
+    "download": None,
+    "confirmation": "breathe",
+    "greasyfork": "swing",
+    "openuserjs": "float",
+    "steam": "swing",
+    "mods-count": "cube",
+    "subscribers": "float",
+    "visits": "blink",
+    "conversion": "tilt",
+    "favorites": "heartbeat",
+}
+
+
+def icon_extra(name, dur, delay):
+    if name == "about":
+        return f"""    @media (prefers-reduced-motion: no-preference) {{
+      .icon > circle {{ animation: about-nod 3.2s ease-in-out {delay}s infinite; }}
+      .icon > path {{ animation: about-body 3.2s ease-in-out {delay}s infinite; }}
+    }}
+    @keyframes about-nod {{ 0%, 100% {{ transform: translateY(0.6px); }} 50% {{ transform: translateY(-1px); }} }}
+    @keyframes about-body {{ 0%, 100% {{ opacity: 0.8; }} 50% {{ opacity: 1; }} }}
+"""
+    if name == "mods":
+        return f"""    @media (prefers-reduced-motion: no-preference) {{
+      .icon > circle {{ transform-box: fill-box; transform-origin: center; }}
+      .icon > circle:nth-of-type(1) {{ animation: mods-dot 1.8s ease-in-out {delay}s infinite; }}
+      .icon > circle:nth-of-type(2) {{ animation: mods-dot 1.8s ease-in-out {delay - 0.9:.1f}s infinite; }}
+    }}
+    @keyframes mods-dot {{ 0%, 100% {{ opacity: 0.45; transform: scale(0.8); }} 50% {{ opacity: 1; transform: scale(1.15); }} }}
+"""
+    if name == "techs":
+        return f"""    @media (prefers-reduced-motion: no-preference) {{
+      .icon > path:nth-child(1) {{ animation: bracket-l {dur:.2f}s ease-in-out {delay}s infinite; }}
+      .icon > path:nth-child(2) {{ animation: bracket-r {dur:.2f}s ease-in-out {delay}s infinite; }}
+      .icon > path:nth-child(3) {{ animation: slash-glow {dur:.2f}s ease-in-out {delay}s infinite; }}
+    }}
+    @keyframes bracket-l {{ 0%, 100% {{ transform: translateX(0); }} 50% {{ transform: translateX(-1.5px); }} }}
+    @keyframes bracket-r {{ 0%, 100% {{ transform: translateX(0); }} 50% {{ transform: translateX(1.5px); }} }}
+    @keyframes slash-glow {{ 0%, 100% {{ opacity: 0.55; }} 50% {{ opacity: 1; }} }}
+"""
+    if name == "browse":
+        return f"""    @media (prefers-reduced-motion: no-preference) {{
+      .icon g > rect {{ transform-box: fill-box; transform-origin: center; animation: tile-pulse 3.2s ease-in-out {delay}s infinite; }}
+      .icon g > rect:nth-child(2) {{ animation-delay: {delay - 0.15:.1f}s; }}
+      .icon g > rect:nth-child(3) {{ animation-delay: {delay - 0.3:.1f}s; }}
+      .icon g > rect:nth-child(4) {{ animation-delay: {delay - 0.45:.1f}s; }}
+    }}
+    @keyframes tile-pulse {{ 0%, 100% {{ transform: scale(1); opacity: 0.78; }} 50% {{ transform: scale(1.14); opacity: 1; }} }}
+"""
+    if name == "website":
+        return f"""    @media (prefers-reduced-motion: no-preference) {{
+      .icon > ellipse, .icon > path {{ transform-box: fill-box; transform-origin: center; }}
+      .icon > ellipse {{ animation: meridian 3.8s ease-in-out {delay}s infinite; }}
+      .icon > path {{ animation: equator 3.8s ease-in-out {delay}s infinite; }}
+    }}
+    @keyframes meridian {{ 0%, 100% {{ transform: scaleX(0.55); opacity: 0.65; }} 50% {{ transform: scaleX(1.15); opacity: 1; }} }}
+    @keyframes equator {{ 0%, 100% {{ transform: scaleX(0.82); opacity: 0.65; }} 50% {{ transform: scaleX(1); opacity: 1; }} }}
+"""
+    if name == "download":
+        return f"""    @media (prefers-reduced-motion: no-preference) {{
+      .icon > path:nth-child(1), .icon > path:nth-child(2) {{ animation: arrow-drop 2.2s ease-in-out {delay}s infinite; }}
+      .icon > path:nth-child(3) {{ animation: tray-glow 2.2s ease-in-out {delay}s infinite; }}
+    }}
+    @keyframes arrow-drop {{ 0%, 100% {{ transform: translateY(-1.6px); }} 50% {{ transform: translateY(1.8px); }} }}
+    @keyframes tray-glow {{ 0%, 100% {{ opacity: 0.7; }} 50% {{ opacity: 1; }} }}
+"""
+    if name == "confirmation":
+        return f"""    @media (prefers-reduced-motion: no-preference) {{
+      .icon > path:nth-child(2) {{ transform-box: fill-box; transform-origin: center; animation: check-pop 3.8s ease-in-out {delay}s infinite; }}
+    }}
+    @keyframes check-pop {{ 0%, 100% {{ transform: scale(1); opacity: 1; }} 35% {{ transform: scale(0.5); opacity: 0.3; }} 52% {{ transform: scale(1.1); opacity: 1; }} 64% {{ transform: scale(1); }} }}
+"""
+    if name == "openuserjs":
+        return f"""    @media (prefers-reduced-motion: no-preference) {{
+      .icon > path:nth-child(1) {{ animation: brace-l {dur:.2f}s ease-in-out {delay}s infinite; }}
+      .icon > path:nth-child(2) {{ animation: brace-r {dur:.2f}s ease-in-out {delay}s infinite; }}
+    }}
+    @keyframes brace-l {{ 0%, 100% {{ transform: translateX(0); }} 50% {{ transform: translateX(-1.3px); }} }}
+    @keyframes brace-r {{ 0%, 100% {{ transform: translateX(0); }} 50% {{ transform: translateX(1.3px); }} }}
+"""
+    if name == "subscribers":
+        return f"""    @media (prefers-reduced-motion: no-preference) {{
+      .icon > path:nth-of-type(2), .icon > path:nth-of-type(3) {{ animation: neighbor-pulse {dur:.2f}s ease-in-out {delay}s infinite; }}
+    }}
+    @keyframes neighbor-pulse {{ 0%, 100% {{ opacity: 0.55; }} 50% {{ opacity: 1; }} }}
+"""
+    if name == "visits":
+        return f"""    @media (prefers-reduced-motion: no-preference) {{
+      .icon > circle {{ transform-box: fill-box; transform-origin: center; animation: pupil-look 4s ease-in-out {delay}s infinite; }}
+    }}
+    @keyframes pupil-look {{ 0%, 100% {{ transform: translateX(0); }} 25% {{ transform: translateX(1.6px); }} 50% {{ transform: translateX(0); }} 75% {{ transform: translateX(-1.6px); }} }}
+"""
+    return ""
+
+
+def icon_css(name):
+    seed = sum(map(ord, name))
+    dur = 3.4 + (seed % 4) * 0.25
+    delay = -round(((seed % 40) + 1) / 10, 1)
+    glint_dur = 5.2 + (seed % 5) * 0.3
+    glint_delay = -round(((seed % 50) + 1) / 10, 1)
+    motion = MOTION.get(name, "float")
+    motion_rule = (
+        f"      .icon {{ animation: {motion} {dur:.2f}s ease-in-out {delay}s infinite; }}\n"
+        if motion
+        else ""
+    )
+    extra = icon_extra(name, dur, delay)
+    return f"""  <style>
+    .halo, .icon {{ transform-box: fill-box; transform-origin: center; }}
+    .halo {{ opacity: .55; }}
+    .glint {{ opacity: 0; }}
+    @media (prefers-reduced-motion: no-preference) {{
+      .halo {{ animation: halo {dur + 0.4:.2f}s ease-in-out {delay}s infinite; }}
+{motion_rule}      .glint {{ animation: glint {glint_dur:.2f}s cubic-bezier(0.33, 1, 0.68, 1) {glint_delay}s infinite; }}
+    }}
+    @keyframes halo {{ 0%, 100% {{ opacity: .25; transform: scale(.82); }} 50% {{ opacity: .95; transform: scale(1.16); }} }}
+    @keyframes float {{ 0%, 100% {{ transform: translateY(1.3px) scale(.98); }} 50% {{ transform: translateY(-1.6px) scale(1.03); }} }}
+    @keyframes breathe {{ 0%, 100% {{ transform: scale(.94); opacity: 1; }} 50% {{ transform: scale(1.12); opacity: .86; }} }}
+    @keyframes twinkle {{ 0%, 100% {{ transform: rotate(-12deg) scale(.9); opacity: .85; }} 50% {{ transform: rotate(12deg) scale(1.18); opacity: 1; }} }}
+    @keyframes swing {{ 0%, 100% {{ transform: rotate(-6deg); }} 50% {{ transform: rotate(6deg); }} }}
+    @keyframes tilt {{ 0%, 100% {{ transform: rotate(-5deg); }} 50% {{ transform: rotate(5deg); }} }}
+    @keyframes cube {{ 0%, 100% {{ transform: translateY(1.2px) rotate(-4deg); }} 50% {{ transform: translateY(-1.6px) rotate(4deg); }} }}
+    @keyframes heartbeat {{ 0%, 100% {{ transform: scale(1); }} 14% {{ transform: scale(1.16); }} 28% {{ transform: scale(1); }} 42% {{ transform: scale(1.1); }} 56% {{ transform: scale(1); }} }}
+    @keyframes blink {{ 0%, 40%, 52%, 100% {{ transform: scaleY(1); }} 46% {{ transform: scaleY(.18); }} }}
+    @keyframes glint {{
+      0% {{ opacity: 0; transform: translateX(0) skewX(-20deg); }}
+      2% {{ opacity: 1; }}
+      14% {{ opacity: 1; transform: translateX(64px) skewX(-20deg); }}
+      15%, 100% {{ opacity: 0; transform: translateX(64px) skewX(-20deg); }}
+    }}
+{extra}  </style>"""
+
+
 TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-hidden="true">
+{style}
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1220"/>
@@ -115,10 +261,24 @@ TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width=
       <stop offset="0" stop-color="#2dd4bf"/>
       <stop offset="1" stop-color="#60a5fa"/>
     </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="0.5" y="0.5" width="31" height="31" rx="8"/></clipPath>
   </defs>
   <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="url(#bg)" stroke="#1e293b"/>
-  <g fill="none" stroke="url(#fg)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse class="halo" cx="16" cy="16" rx="11" ry="11" fill="url(#halo)"/>
+  <g class="icon" fill="none" stroke="url(#fg)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
 {icon}  </g>
+  <g clip-path="url(#tile)">
+    <rect class="glint" x="-16" y="0" width="12" height="32" fill="url(#glint)"/>
+  </g>
 </svg>
 """
 
@@ -126,11 +286,15 @@ TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width=
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     for name, icon in ICONS.items():
-        (OUT / f"{name}.svg").write_text(TEMPLATE.format(icon=icon.lstrip("\n")), encoding="utf-8")
+        (OUT / f"{name}.svg").write_text(
+            TEMPLATE.format(style=icon_css(name), icon=icon.lstrip("\n")), encoding="utf-8"
+        )
         print(f"wrote assets/icons/{name}.svg")
     link_template = TEMPLATE.replace('stroke-width="1.8"', 'stroke-width="2.2"')
     for name, icon in LINK_ICONS.items():
-        (OUT / f"{name}.svg").write_text(link_template.format(icon=icon.lstrip("\n")), encoding="utf-8")
+        (OUT / f"{name}.svg").write_text(
+            link_template.format(style=icon_css(name), icon=icon.lstrip("\n")), encoding="utf-8"
+        )
         print(f"wrote assets/icons/{name}.svg")
 
 

@@ -1,4 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-hidden="true">
+  <style>
+    .halo, .icon { transform-box: fill-box; transform-origin: center; }
+    .halo { opacity: .55; }
+    .glint { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .halo { animation: halo 4.05s ease-in-out -1.0s infinite; }
+      .icon { animation: breathe 3.65s ease-in-out -1.0s infinite; }
+      .glint { animation: glint 6.40s cubic-bezier(0.33, 1, 0.68, 1) -4.0s infinite; }
+    }
+    @keyframes halo { 0%, 100% { opacity: .25; transform: scale(.82); } 50% { opacity: .95; transform: scale(1.16); } }
+    @keyframes float { 0%, 100% { transform: translateY(1.3px) scale(.98); } 50% { transform: translateY(-1.6px) scale(1.03); } }
+    @keyframes breathe { 0%, 100% { transform: scale(.94); opacity: 1; } 50% { transform: scale(1.12); opacity: .86; } }
+    @keyframes twinkle { 0%, 100% { transform: rotate(-12deg) scale(.9); opacity: .85; } 50% { transform: rotate(12deg) scale(1.18); opacity: 1; } }
+    @keyframes swing { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+    @keyframes tilt { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+    @keyframes cube { 0%, 100% { transform: translateY(1.2px) rotate(-4deg); } 50% { transform: translateY(-1.6px) rotate(4deg); } }
+    @keyframes heartbeat { 0%, 100% { transform: scale(1); } 14% { transform: scale(1.16); } 28% { transform: scale(1); } 42% { transform: scale(1.1); } 56% { transform: scale(1); } }
+    @keyframes blink { 0%, 40%, 52%, 100% { transform: scaleY(1); } 46% { transform: scaleY(.18); } }
+    @keyframes glint {
+      0% { opacity: 0; transform: translateX(0) skewX(-20deg); }
+      2% { opacity: 1; }
+      14% { opacity: 1; transform: translateX(64px) skewX(-20deg); }
+      15%, 100% { opacity: 0; transform: translateX(64px) skewX(-20deg); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .icon > path:nth-child(2) { transform-box: fill-box; transform-origin: center; animation: check-pop 3.8s ease-in-out -1.0s infinite; }
+    }
+    @keyframes check-pop { 0%, 100% { transform: scale(1); opacity: 1; } 35% { transform: scale(0.5); opacity: 0.3; } 52% { transform: scale(1.1); opacity: 1; } 64% { transform: scale(1); } }
+  </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1220"/>
@@ -8,10 +37,24 @@
       <stop offset="0" stop-color="#2dd4bf"/>
       <stop offset="1" stop-color="#60a5fa"/>
     </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="0.5" y="0.5" width="31" height="31" rx="8"/></clipPath>
   </defs>
   <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="url(#bg)" stroke="#1e293b"/>
-  <g fill="none" stroke="url(#fg)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse class="halo" cx="16" cy="16" rx="11" ry="11" fill="url(#halo)"/>
+  <g class="icon" fill="none" stroke="url(#fg)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M16 6.5l8 3v6c0 4.5-3.2 8.3-8 9.8-4.8-1.5-8-5.3-8-9.8v-6l8-3z"/>
     <path d="M12.2 16.2l2.6 2.6 5-5.2"/>
+  </g>
+  <g clip-path="url(#tile)">
+    <rect class="glint" x="-16" y="0" width="12" height="32" fill="url(#glint)"/>
   </g>
 </svg>

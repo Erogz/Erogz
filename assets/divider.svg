@@ -1,11 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-label="Section divider">
+  <style>
+    .gem, .halo { transform-box: fill-box; transform-origin: center; }
+    .spark { transform-box: view-box; transform-origin: 600px 14px; }
+    .flow, .spark { opacity: 0; }
+    .gem { opacity: 0.8; }
+    .halo { opacity: 0.12; }
+    @media (prefers-reduced-motion: no-preference) {
+      .flow { animation: flow 4.6s cubic-bezier(0.33, 1, 0.68, 1) 800ms infinite; }
+      .gem { animation: gem 3.2s ease-in-out infinite; }
+      .halo { animation: gem-halo 3.2s ease-in-out infinite; }
+      .spark { animation: orbit 5s linear infinite; }
+    }
+    @keyframes flow {
+      0% { opacity: 0; transform: translateX(0); }
+      3% { opacity: 1; }
+      40% { opacity: 1; transform: translateX(1340px); }
+      43%, 100% { opacity: 0; transform: translateX(1340px); }
+    }
+    @keyframes gem {
+      0%, 100% { transform: scale(1); opacity: 0.8; }
+      50% { transform: scale(1.25); opacity: 1; }
+    }
+    @keyframes gem-halo {
+      0%, 100% { transform: scale(1); opacity: 0.12; }
+      50% { transform: scale(1.5); opacity: 0.38; }
+    }
+    @keyframes orbit {
+      0% { transform: rotate(0deg); opacity: 0; }
+      12% { opacity: 0.9; }
+      85% { opacity: 0.6; }
+      100% { transform: rotate(360deg); opacity: 0; }
+    }
+  </style>
   <defs>
     <linearGradient id="d" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#0d9488" stop-opacity="0"/>
       <stop offset="0.5" stop-color="#0d9488" stop-opacity="0.55"/>
       <stop offset="1" stop-color="#0d9488" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#5eead4" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="line"><rect x="60" y="12.5" width="1080" height="3"/></clipPath>
   </defs>
   <rect x="60" y="13.5" width="1080" height="1" fill="url(#d)"/>
-  <rect x="594" y="8" width="12" height="12" rx="2" transform="rotate(45 600 14)" fill="#0d9488" opacity="0.8"/>
+  <g clip-path="url(#line)">
+    <rect class="flow" x="-260" y="13" width="280" height="2" fill="url(#flow)"/>
+  </g>
+  <g transform="rotate(45 600 14)">
+    <rect class="halo" x="589" y="3" width="22" height="22" rx="5" fill="#2dd4bf"/>
+    <rect class="gem" x="594" y="8" width="12" height="12" rx="2" fill="#0d9488"/>
+  </g>
+  <circle class="spark" cx="609" cy="14" r="1.6" fill="#5eead4"/>
 </svg>

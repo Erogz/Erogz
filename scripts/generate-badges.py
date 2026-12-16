@@ -30,18 +30,69 @@ BADGES = [
     ("workshop-badge.svg", "workshop", "STEAM WORKSHOP", "Mods"),
 ]
 
+def motion_css(sweep, delay, chev_delay):
+    return f"""  <style>
+    .halo, .badge-icon, .chev {{ transform-box: fill-box; transform-origin: center; }}
+    .sheen, .rim {{ opacity: 0; }}
+    .halo {{ opacity: .55; }}
+    @media (prefers-reduced-motion: no-preference) {{
+      .halo {{ animation: halo 4.2s ease-in-out {delay}s infinite; }}
+      .badge-icon {{ animation: iconPulse 4.2s ease-in-out {delay}s infinite; }}
+      .chev {{ animation: chev 2.2s ease-in-out {chev_delay}s infinite; }}
+      .rim {{ animation: rim 4.2s ease-in-out {delay}s infinite; }}
+      .sheen {{ animation: sheen 5.5s cubic-bezier(0.33, 1, 0.68, 1) {chev_delay}s infinite; }}
+    }}
+    @keyframes sheen {{
+      0% {{ opacity: 0; transform: translateX(0) skewX(-18deg); }}
+      1.5% {{ opacity: 1; }}
+      18% {{ opacity: 1; transform: translateX({sweep}px) skewX(-18deg); }}
+      19%, 100% {{ opacity: 0; transform: translateX({sweep}px) skewX(-18deg); }}
+    }}
+    @keyframes halo {{ 0%, 100% {{ opacity: .25; transform: scale(.8); }} 50% {{ opacity: .95; transform: scale(1.24); }} }}
+    @keyframes iconPulse {{ 0%, 100% {{ transform: scale(1) translateY(0) rotate(0deg); }} 50% {{ transform: scale(1.1) translateY(-2px) rotate(-1.5deg); }} }}
+    @keyframes chev {{ 0%, 100% {{ transform: translateX(0); opacity: .55; }} 50% {{ transform: translateX(4.5px); opacity: 1; }} }}
+    @keyframes rim {{ 0%, 100% {{ opacity: 0; }} 50% {{ opacity: .55; }} }}
+  </style>"""
+
+
+def phases(name):
+    seed = sum(map(ord, name))
+    delay = -round(((seed % 50) + 1) / 10, 1)
+    chev_delay = -round(((seed % 26) + 1) / 10, 1)
+    return delay, chev_delay
+
+
 TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" role="img" aria-label="{aria}">
+  <title>{aria}</title>
+{css}
   <defs>
     <linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="22" y1="18" x2="50" y2="46">
       <stop offset="0" stop-color="#2dd4bf"/>
       <stop offset="1" stop-color="#60a5fa"/>
     </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#2dd4bf" stop-opacity="0.12"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.75" stop-color="#60a5fa" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect x="0.5" y="0.5" width="279" height="63" rx="14"/></clipPath>
   </defs>
   <rect x="0.5" y="0.5" width="279" height="63" rx="14" fill="#0f1a2d" stroke="#1e2d47"/>
-  {icon}
+  <rect class="rim" x="1" y="1" width="278" height="62" rx="13.5" fill="none" stroke="#2dd4bf" stroke-width="1.5"/>
+  <ellipse class="halo" cx="42" cy="32" rx="32" ry="28" fill="url(#halo)"/>
+  <g class="badge-icon">{icon}</g>
   <text x="60" y="26" fill="#94a3b8" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6">{label}</text>
   <text x="60" y="46" fill="#e6edf3" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="20" font-weight="700">{value}</text>
-  <path d="M252 26l6 6-6 6" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="chev" d="M252 26l6 6-6 6" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g clip-path="url(#card)">
+    <rect class="sheen" x="-80" y="0" width="64" height="64" fill="url(#sheenGrad)"/>
+  </g>
 </svg>
 """
 
@@ -56,24 +107,45 @@ ACTION_BADGES = [
 ]
 
 ACTION_TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 48" width="{width}" height="48" role="img" aria-label="{label}">
+  <title>{label}</title>
+{css}
   <defs>
     <linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="4" y1="4" x2="28" y2="28">
       <stop offset="0" stop-color="#2dd4bf"/>
       <stop offset="1" stop-color="#60a5fa"/>
     </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#2dd4bf" stop-opacity="0.12"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.75" stop-color="#60a5fa" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect x="0.5" y="0.5" width="{inner}" height="47" rx="12"/></clipPath>
   </defs>
   <rect x="0.5" y="0.5" width="{inner}" height="47" rx="12" fill="#0f1a2d" stroke="#1e2d47"/>
-  <g transform="translate(14 14) scale(0.625)" fill="none" stroke="url(#fg)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{icon}</g>
+  <rect class="rim" x="1" y="1" width="{rim}" height="46" rx="11.5" fill="none" stroke="#2dd4bf" stroke-width="1.4"/>
+  <ellipse class="halo" cx="25" cy="24" rx="18" ry="18" fill="url(#halo)"/>
+  <g class="badge-icon"><g transform="translate(14 14) scale(0.625)" fill="none" stroke="url(#fg)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{icon}</g></g>
   <text x="44" y="29.5" fill="#e6edf3" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="15.5" font-weight="600">{label}</text>
-  <path d="M{chevron} 18l5 6-5 6" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="chev" d="M{chevron} 18l5 6-5 6" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g clip-path="url(#card)">
+    <rect class="sheen" x="-76" y="0" width="58" height="48" fill="url(#sheenGrad)"/>
+  </g>
 </svg>
 """
 
 
 def main() -> None:
     for filename, icon, label, value in BADGES:
+        delay, chev_delay = phases(filename)
         svg = TEMPLATE.format(
             aria=escape(f"{label.title()}: {value}"),
+            css=motion_css(400, delay, chev_delay),
             icon=ICONS[icon],
             label=escape(label),
             value=escape(value),
@@ -84,9 +156,12 @@ def main() -> None:
     link_icons = run_path(str(Path(__file__).with_name("generate-icons.py")))["LINK_ICONS"]
     for filename, icon, label in ACTION_BADGES:
         width = max(136, 86 + round(len(label) * 8.4))
+        delay, chev_delay = phases(filename)
         svg = ACTION_TEMPLATE.format(
             width=width,
             inner=width - 1,
+            rim=width - 2,
+            css=motion_css(width + 150, delay, chev_delay),
             label=escape(label),
             icon=link_icons[icon].strip(),
             chevron=width - 23,

@@ -1,13 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" role="img" aria-label="Steam Profile: ER0GZ">
+  <title>Steam Profile: ER0GZ</title>
+  <style>
+    .halo, .badge-icon, .chev { transform-box: fill-box; transform-origin: center; }
+    .sheen, .rim { opacity: 0; }
+    .halo { opacity: .55; }
+    @media (prefers-reduced-motion: no-preference) {
+      .halo { animation: halo 4.2s ease-in-out -1.5s infinite; }
+      .badge-icon { animation: iconPulse 4.2s ease-in-out -1.5s infinite; }
+      .chev { animation: chev 2.2s ease-in-out -0.9s infinite; }
+      .rim { animation: rim 4.2s ease-in-out -1.5s infinite; }
+      .sheen { animation: sheen 5.5s cubic-bezier(0.33, 1, 0.68, 1) -0.9s infinite; }
+    }
+    @keyframes sheen {
+      0% { opacity: 0; transform: translateX(0) skewX(-18deg); }
+      1.5% { opacity: 1; }
+      18% { opacity: 1; transform: translateX(400px) skewX(-18deg); }
+      19%, 100% { opacity: 0; transform: translateX(400px) skewX(-18deg); }
+    }
+    @keyframes halo { 0%, 100% { opacity: .25; transform: scale(.8); } 50% { opacity: .95; transform: scale(1.24); } }
+    @keyframes iconPulse { 0%, 100% { transform: scale(1) translateY(0) rotate(0deg); } 50% { transform: scale(1.1) translateY(-2px) rotate(-1.5deg); } }
+    @keyframes chev { 0%, 100% { transform: translateX(0); opacity: .55; } 50% { transform: translateX(4.5px); opacity: 1; } }
+    @keyframes rim { 0%, 100% { opacity: 0; } 50% { opacity: .55; } }
+  </style>
   <defs>
     <linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="22" y1="18" x2="50" y2="46">
       <stop offset="0" stop-color="#2dd4bf"/>
       <stop offset="1" stop-color="#60a5fa"/>
     </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#2dd4bf" stop-opacity="0.12"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.75" stop-color="#60a5fa" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect x="0.5" y="0.5" width="279" height="63" rx="14"/></clipPath>
   </defs>
   <rect x="0.5" y="0.5" width="279" height="63" rx="14" fill="#0f1a2d" stroke="#1e2d47"/>
-  <path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0zM7.54 18.21l-1.473-.61c.262.543.714.999 1.314 1.25 1.297.539 2.793-.076 3.332-1.375.263-.63.264-1.319.005-1.949s-.75-1.121-1.377-1.383c-.624-.26-1.29-.249-1.878-.03l1.523.63c.956.4 1.409 1.5 1.009 2.455-.397.957-1.497 1.41-2.454 1.012H7.54zm11.415-9.303c0-1.662-1.353-3.015-3.015-3.015-1.665 0-3.015 1.353-3.015 3.015 0 1.665 1.35 3.015 3.015 3.015 1.663 0 3.015-1.35 3.015-3.015zm-5.273-.005c0-1.252 1.013-2.266 2.265-2.266 1.249 0 2.266 1.014 2.266 2.266 0 1.251-1.017 2.265-2.266 2.265-1.253 0-2.265-1.014-2.265-2.265z" transform="translate(22 18) scale(1.1666667)" fill="url(#fg)"/>
+  <rect class="rim" x="1" y="1" width="278" height="62" rx="13.5" fill="none" stroke="#2dd4bf" stroke-width="1.5"/>
+  <ellipse class="halo" cx="42" cy="32" rx="32" ry="28" fill="url(#halo)"/>
+  <g class="badge-icon"><path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0zM7.54 18.21l-1.473-.61c.262.543.714.999 1.314 1.25 1.297.539 2.793-.076 3.332-1.375.263-.63.264-1.319.005-1.949s-.75-1.121-1.377-1.383c-.624-.26-1.29-.249-1.878-.03l1.523.63c.956.4 1.409 1.5 1.009 2.455-.397.957-1.497 1.41-2.454 1.012H7.54zm11.415-9.303c0-1.662-1.353-3.015-3.015-3.015-1.665 0-3.015 1.353-3.015 3.015 0 1.665 1.35 3.015 3.015 3.015 1.663 0 3.015-1.35 3.015-3.015zm-5.273-.005c0-1.252 1.013-2.266 2.265-2.266 1.249 0 2.266 1.014 2.266 2.266 0 1.251-1.017 2.265-2.266 2.265-1.253 0-2.265-1.014-2.265-2.265z" transform="translate(22 18) scale(1.1666667)" fill="url(#fg)"/></g>
   <text x="60" y="26" fill="#94a3b8" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6">STEAM PROFILE</text>
   <text x="60" y="46" fill="#e6edf3" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="20" font-weight="700">ER0GZ</text>
-  <path d="M252 26l6 6-6 6" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="chev" d="M252 26l6 6-6 6" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g clip-path="url(#card)">
+    <rect class="sheen" x="-80" y="0" width="64" height="64" fill="url(#sheenGrad)"/>
+  </g>
 </svg>
