@@ -4,9 +4,9 @@
     .halo { opacity: .55; }
     .glint { opacity: 0; }
     @media (prefers-reduced-motion: no-preference) {
-      .halo { animation: halo 4.30s ease-in-out -1.1s infinite; }
-      .icon { animation: breathe 3.90s ease-in-out -1.1s infinite; }
-      .glint { animation: glint 5.20s cubic-bezier(0.33, 1, 0.68, 1) -0.1s infinite; }
+      .halo { animation: halo 4.00s ease-in-out 0.0s infinite; }
+      .icon { animation: breathe 4.00s ease-in-out 0.0s infinite; }
+      .glint { animation: glint 5.20s cubic-bezier(0.33, 1, 0.68, 1) 0.0s infinite; }
     }
     @keyframes halo { 0%, 100% { opacity: .25; transform: scale(.82); } 50% { opacity: .95; transform: scale(1.16); } }
     @keyframes float { 0%, 100% { transform: translateY(1.3px) scale(.98); } 50% { transform: translateY(-1.6px) scale(1.03); } }

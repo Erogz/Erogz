@@ -4,9 +4,9 @@
     .halo { opacity: .55; }
     .glint { opacity: 0; }
     @media (prefers-reduced-motion: no-preference) {
-      .halo { animation: halo 4.55s ease-in-out -3.6s infinite; }
-      .icon { animation: swing 4.15s ease-in-out -3.6s infinite; }
-      .glint { animation: glint 5.20s cubic-bezier(0.33, 1, 0.68, 1) -3.6s infinite; }
+      .halo { animation: halo 4.00s ease-in-out 0.0s infinite; }
+      .icon { animation: swing 4.00s ease-in-out 0.0s infinite; }
+      .glint { animation: glint 5.20s cubic-bezier(0.33, 1, 0.68, 1) 0.0s infinite; }
     }
     @keyframes halo { 0%, 100% { opacity: .25; transform: scale(.82); } 50% { opacity: .95; transform: scale(1.16); } }
     @keyframes float { 0%, 100% { transform: translateY(1.3px) scale(.98); } 50% { transform: translateY(-1.6px) scale(1.03); } }
@@ -24,9 +24,7 @@
       15%, 100% { opacity: 0; transform: translateX(64px) skewX(-20deg); }
     }
     @media (prefers-reduced-motion: no-preference) {
-      .icon > circle { transform-box: fill-box; transform-origin: center; }
-      .icon > circle:nth-of-type(1) { animation: mods-dot 1.8s ease-in-out -3.6s infinite; }
-      .icon > circle:nth-of-type(2) { animation: mods-dot 1.8s ease-in-out -4.5s infinite; }
+      .icon > circle { transform-box: fill-box; transform-origin: center; animation: mods-dot 4.00s ease-in-out 0.0s infinite; }
     }
     @keyframes mods-dot { 0%, 100% { opacity: 0.45; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.15); } }
   </style>

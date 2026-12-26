@@ -56,15 +56,15 @@ CSS = """  <style>
     .sheen, .mote-a, .mote-b, .spark-star, .bokeh { opacity: 0; }
     .tile-halo { opacity: 0.35; }
     @media (prefers-reduced-motion: no-preference) {
-      .glow { animation: bloom 900ms ease-out both, drift 8.5s ease-in-out infinite alternate; }
-      .glow-b { animation-name: bloom, drift-b; animation-duration: 900ms, 11s; }
+      .glow { animation: bloom 900ms ease-out both, drift 9s ease-in-out infinite alternate; }
+      .glow-b { animation-name: bloom, drift-b; animation-duration: 900ms, 9s; }
       .tile-icon { animation: iconFloat 3.2s ease-in-out infinite; }
       .tile-halo { animation: halo 3.2s ease-in-out infinite; }
       .mote-a { animation: mote-a 6s ease-in-out infinite; }
       .mote-b { animation: mote-b 6s ease-in-out infinite; }
       .spark-star { animation: star-twinkle 3.6s ease-in-out infinite; }
       .bokeh-a { animation: bokeh-a 12s ease-in-out infinite alternate; }
-      .bokeh-b { animation: bokeh-b 14s ease-in-out infinite alternate; }
+      .bokeh-b { animation: bokeh-b 12s ease-in-out infinite alternate; }
       .sheen { animation: sheen 6s cubic-bezier(0.33, 1, 0.68, 1) 1.2s infinite; }
     }
     @keyframes bloom { from { opacity: 0; } to { opacity: 1; } }
@@ -117,14 +117,13 @@ def render():
         row, col = divmod(index, COLS)
         x = LEFT + col * (TILE_W + GAP_X)
         y = TOP + row * (TILE_H + GAP_Y)
-        phase = round(index * 0.19 + (sum(map(ord, label)) % 9) * 0.04, 2)
         tiles.append('  <g class="tile">')
         tiles.append(f'    <rect x="{x}" y="{y}" width="{TILE_W}" height="{TILE_H}" rx="14" fill="#0f1a2d" stroke="#1e2d47"/>')
         tiles.append(
             f'    <ellipse class="tile-halo" cx="{x + 39}" cy="{y + 36}" rx="32" ry="28" '
-            f'fill="url(#tileGlow)" style="animation-delay:-{phase:.2f}s"/>'
+            f'fill="url(#tileGlow)"/>'
         )
-        tiles.append(f'    <g class="tile-icon" style="animation-delay:-{phase:.2f}s">')
+        tiles.append('    <g class="tile-icon">')
         if slug:
             path = fetch_logo(slug)
             tiles.append(f'      <path d="{path}" transform="translate({x + 24} {y + 21}) scale(1.25)" fill="url(#fg)"/>')
@@ -147,17 +146,16 @@ def render():
     grid = "\n".join(tiles)
 
     ambient = []
-    for cx, cy, r, grad, cls, delay in [
-        (34, 180, 70, "bokehGrad", "bokeh-a", -3.0),
-        (1166, 180, 72, "bokehGradBlue", "bokeh-b", -7.0),
-        (264, 300, 62, "bokehGrad", "bokeh-a", -9.0),
-        (488, 40, 58, "bokehGradBlue", "bokeh-b", -5.0),
-        (712, 318, 62, "bokehGrad", "bokeh-a", -1.5),
-        (936, 44, 58, "bokehGradBlue", "bokeh-b", -11.0),
+    for cx, cy, r, grad, cls in [
+        (34, 180, 70, "bokehGrad", "bokeh-a"),
+        (1166, 180, 72, "bokehGradBlue", "bokeh-b"),
+        (264, 300, 62, "bokehGrad", "bokeh-a"),
+        (488, 40, 58, "bokehGradBlue", "bokeh-b"),
+        (712, 318, 62, "bokehGrad", "bokeh-a"),
+        (936, 44, 58, "bokehGradBlue", "bokeh-b"),
     ]:
         ambient.append(
-            f'  <circle class="bokeh {cls}" cx="{cx}" cy="{cy}" r="{r}" '
-            f'fill="url(#{grad})" style="animation-delay:{delay}s"/>'
+            f'  <circle class="bokeh {cls}" cx="{cx}" cy="{cy}" r="{r}" fill="url(#{grad})"/>'
         )
 
     colors = ["#2dd4bf", "#60a5fa", "#5eead4", "#93c5fd"]
@@ -165,33 +163,29 @@ def render():
         for j in range(4):
             y = 54 + ((j * 73 + i * 41) % 264)
             r = round(1.0 + ((i + j * 2) % 4) * 0.35, 2)
-            delay = -round(0.4 + ((i * 7 + j * 13) % 54) / 10, 1)
-            dur = 4.6 + ((i * 3 + j * 5) % 5) * 0.55
             cls = "mote-a" if (i + j) % 2 == 0 else "mote-b"
             ambient.append(
-                f'  <circle class="{cls}" cx="{x}" cy="{y}" r="{r}" fill="{colors[(i + j) % 4]}" '
-                f'style="animation-delay:{delay}s;animation-duration:{dur:.2f}s"/>'
+                f'  <circle class="{cls}" cx="{x}" cy="{y}" r="{r}" fill="{colors[(i + j) % 4]}"/>'
             )
 
-    for cx, cy, r, color, delay, dur in [
-        (264, 96, 1.1, "#e0f2fe", -0.6, 3.8),
-        (488, 220, 1.3, "#5eead4", -2.1, 4.4),
-        (712, 120, 0.9, "#ffffff", -1.3, 3.4),
-        (936, 260, 1.2, "#60a5fa", -3.2, 4.2),
-        (36, 80, 1.0, "#5eead4", -0.9, 4.6),
-        (36, 280, 1.2, "#60a5fa", -2.7, 3.6),
-        (1164, 120, 1.1, "#e0f2fe", -1.8, 4.8),
-        (1164, 270, 0.9, "#5eead4", -3.7, 3.2),
-        (360, 36, 1.0, "#60a5fa", -2.4, 4.1),
-        (600, 322, 1.2, "#5eead4", -0.3, 3.9),
-        (820, 34, 1.1, "#e0f2fe", -3.5, 4.7),
-        (600, 134, 0.9, "#93c5fd", -1.1, 3.5),
-        (600, 210, 1.0, "#5eead4", -2.9, 4.3),
-        (140, 324, 1.0, "#60a5fa", -4.2, 4.0),
+    for cx, cy, r, color in [
+        (264, 96, 1.1, "#e0f2fe"),
+        (488, 220, 1.3, "#5eead4"),
+        (712, 120, 0.9, "#ffffff"),
+        (936, 260, 1.2, "#60a5fa"),
+        (36, 80, 1.0, "#5eead4"),
+        (36, 280, 1.2, "#60a5fa"),
+        (1164, 120, 1.1, "#e0f2fe"),
+        (1164, 270, 0.9, "#5eead4"),
+        (360, 36, 1.0, "#60a5fa"),
+        (600, 322, 1.2, "#5eead4"),
+        (820, 34, 1.1, "#e0f2fe"),
+        (600, 134, 0.9, "#93c5fd"),
+        (600, 210, 1.0, "#5eead4"),
+        (140, 324, 1.0, "#60a5fa"),
     ]:
         ambient.append(
-            f'  <circle class="spark-star" cx="{cx}" cy="{cy}" r="{r}" fill="{color}" '
-            f'style="animation-delay:{delay}s;animation-duration:{dur}s"/>'
+            f'  <circle class="spark-star" cx="{cx}" cy="{cy}" r="{r}" fill="{color}"/>'
         )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="{escape(aria)}">

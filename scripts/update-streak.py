@@ -46,8 +46,8 @@ ANIMATION_CSS = """  <style>
     .tile-glow { opacity: 0.75; }
     .mini-halo { opacity: 0.55; }
     @media (prefers-reduced-motion: no-preference) {
-      .glow { animation: bloom 900ms ease-out both, drift 8.5s ease-in-out infinite alternate; }
-      .glow-b { animation-name: bloom, drift-b; animation-duration: 900ms, 10.5s; }
+      .glow { animation: bloom 900ms ease-out both, drift 9s ease-in-out infinite alternate; }
+      .glow-b { animation-name: bloom, drift-b; animation-duration: 900ms, 9s; }
       .enter { animation: rise 580ms cubic-bezier(0.23, 1, 0.32, 1) both; }
       .e1 { animation-delay: 0ms; }
       .e2 { animation-delay: 70ms; }
@@ -58,14 +58,13 @@ ANIMATION_CSS = """  <style>
       .flame > path:nth-child(2) { animation: flame-core 1.15s ease-in-out 1.2s infinite; }
       .tile-glow { animation: halo 2.6s ease-in-out infinite; }
       .mini-halo { animation: mini-pulse 3.8s ease-in-out infinite; }
-      .mini-halo.h2 { animation-delay: -1.7s; }
       .pulse-dot { animation: dot-pulse 1.9s ease-in-out infinite; }
-      .ember-a { animation: ember-a 3.6s ease-in-out infinite; }
-      .ember-b { animation: ember-b 4.2s ease-in-out infinite; }
-      .ember-c { animation: ember-c 4.4s ease-in-out infinite; }
+      .ember-a { animation: ember-a 4s ease-in-out infinite; }
+      .ember-b { animation: ember-b 4s ease-in-out infinite; }
+      .ember-c { animation: ember-c 4s ease-in-out infinite; }
       .twinkle-star { animation: star-twinkle 4s ease-in-out infinite; }
       .bokeh-a { animation: bokeh-a 12s ease-in-out infinite alternate; }
-      .bokeh-b { animation: bokeh-b 14s ease-in-out infinite alternate; }
+      .bokeh-b { animation: bokeh-b 12s ease-in-out infinite alternate; }
       .sheen { animation: sheen 5.5s cubic-bezier(0.33, 1, 0.68, 1) 360ms infinite; }
     }
     @keyframes bloom { from { opacity: 0; } to { opacity: 1; } }
@@ -324,17 +323,17 @@ def render(stats):
   <ellipse class="glow glow-b" cx="960" cy="140" rx="320" ry="160" fill="url(#glow2)"/>
   <rect x="24" y="24" width="1152" height="232" rx="24" fill="none" stroke="#1e293b"/>
 
-  <circle class="bokeh bokeh-a" cx="1090" cy="78" r="60" fill="url(#bokehGradBlue)" style="animation-delay:-4s"/>
-  <circle class="bokeh bokeh-b" cx="300" cy="220" r="56" fill="url(#bokehGrad)" style="animation-delay:-8s;animation-duration:15s"/>
+  <circle class="bokeh bokeh-a" cx="1090" cy="78" r="60" fill="url(#bokehGradBlue)"/>
+  <circle class="bokeh bokeh-b" cx="300" cy="220" r="56" fill="url(#bokehGrad)"/>
 
-  <circle class="twinkle-star" cx="60" cy="48" r="1" fill="#e0f2fe" style="animation-delay:-0.7s"/>
-  <circle class="twinkle-star" cx="1132" cy="68" r="1.2" fill="#5eead4" style="animation-delay:-2.3s;animation-duration:4.6s"/>
-  <circle class="twinkle-star" cx="930" cy="230" r="0.9" fill="#60a5fa" style="animation-delay:-1.4s"/>
-  <circle class="twinkle-star" cx="360" cy="58" r="1.1" fill="#ffffff" style="animation-delay:-3.1s;animation-duration:3.6s"/>
-  <circle class="twinkle-star" cx="680" cy="238" r="0.9" fill="#5eead4" style="animation-delay:-0.2s;animation-duration:4.8s"/>
-  <circle class="twinkle-star" cx="520" cy="72" r="1" fill="#60a5fa" style="animation-delay:-2.9s"/>
-  <circle class="twinkle-star" cx="840" cy="50" r="0.8" fill="#e0f2fe" style="animation-delay:-1.9s;animation-duration:3.4s"/>
-  <circle class="twinkle-star" cx="250" cy="236" r="1.1" fill="#5eead4" style="animation-delay:-3.7s;animation-duration:4.4s"/>
+  <circle class="twinkle-star" cx="60" cy="48" r="1" fill="#e0f2fe"/>
+  <circle class="twinkle-star" cx="1132" cy="68" r="1.2" fill="#5eead4"/>
+  <circle class="twinkle-star" cx="930" cy="230" r="0.9" fill="#60a5fa"/>
+  <circle class="twinkle-star" cx="360" cy="58" r="1.1" fill="#ffffff"/>
+  <circle class="twinkle-star" cx="680" cy="238" r="0.9" fill="#5eead4"/>
+  <circle class="twinkle-star" cx="520" cy="72" r="1" fill="#60a5fa"/>
+  <circle class="twinkle-star" cx="840" cy="50" r="0.8" fill="#e0f2fe"/>
+  <circle class="twinkle-star" cx="250" cy="236" r="1.1" fill="#5eead4"/>
 
   <g class="enter e1">
     <ellipse class="tile-glow" cx="86" cy="140" rx="62" ry="62" fill="url(#fireGlow)"/>
@@ -342,15 +341,15 @@ def render(stats):
     <rect class="tile-frame" x="48" y="102" width="76" height="76" rx="18" fill="#0f1a2d" stroke="#1e2d47"/>
     <g transform="translate(52.5 104.8) scale(2)" fill="none" stroke="url(#flameGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g class="flame">{ICON.strip()}</g></g>
     <circle class="ember ember-a" cx="128" cy="136" r="1.8" fill="#fb923c"/>
-    <circle class="ember ember-b" cx="120" cy="120" r="1.4" fill="#fbbf24" style="animation-delay:-1.1s"/>
-    <circle class="ember ember-a" cx="134" cy="116" r="1.2" fill="#fde047" style="animation-delay:-2.2s;animation-duration:4.4s"/>
-    <circle class="ember ember-b" cx="114" cy="150" r="1.5" fill="#f97316" style="animation-delay:-2.9s"/>
-    <circle class="ember ember-c" cx="70" cy="112" r="1.2" fill="#fbbf24" style="animation-delay:-0.7s;animation-duration:4.4s"/>
-    <circle class="ember ember-a" cx="104" cy="100" r="1.4" fill="#fb923c" style="animation-delay:-1.8s"/>
-    <circle class="ember ember-b" cx="132" cy="128" r="1.6" fill="#fde047" style="animation-delay:-3.4s;animation-duration:5s"/>
-    <circle class="ember ember-c" cx="122" cy="152" r="1.1" fill="#fbbf24" style="animation-delay:-2.5s;animation-duration:4.1s"/>
-    <circle class="ember ember-a" cx="92" cy="164" r="1.5" fill="#f97316" style="animation-delay:-4.3s;animation-duration:4.9s"/>
-    <circle class="ember ember-b" cx="138" cy="110" r="1.2" fill="#fb923c" style="animation-delay:-0.9s;animation-duration:4.7s"/>
+    <circle class="ember ember-b" cx="120" cy="120" r="1.4" fill="#fbbf24"/>
+    <circle class="ember ember-a" cx="134" cy="116" r="1.2" fill="#fde047"/>
+    <circle class="ember ember-b" cx="114" cy="150" r="1.5" fill="#f97316"/>
+    <circle class="ember ember-c" cx="70" cy="112" r="1.2" fill="#fbbf24"/>
+    <circle class="ember ember-a" cx="104" cy="100" r="1.4" fill="#fb923c"/>
+    <circle class="ember ember-b" cx="132" cy="128" r="1.6" fill="#fde047"/>
+    <circle class="ember ember-c" cx="122" cy="152" r="1.1" fill="#fbbf24"/>
+    <circle class="ember ember-a" cx="92" cy="164" r="1.5" fill="#f97316"/>
+    <circle class="ember ember-b" cx="138" cy="110" r="1.2" fill="#fb923c"/>
     <text x="142" y="92" fill="#fbbf24" font-family="{FONT}" font-size="11" font-weight="700" letter-spacing="1.7">CURRENT STREAK</text>
     <circle class="pulse-dot" cx="288" cy="88.2" r="3.2" fill="#fbbf24"/>
     <text x="142" y="164" fill="#e6edf3" font-family="{FONT}" font-size="72" font-weight="800"><tspan>{cur}</tspan><tspan dx="10" font-size="20" font-weight="600" fill="#94a3b8">{unit}</tspan></text>

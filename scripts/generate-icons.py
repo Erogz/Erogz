@@ -132,17 +132,15 @@ MOTION = {
 def icon_extra(name, dur, delay):
     if name == "about":
         return f"""    @media (prefers-reduced-motion: no-preference) {{
-      .icon > circle {{ animation: about-nod 3.2s ease-in-out {delay}s infinite; }}
-      .icon > path {{ animation: about-body 3.2s ease-in-out {delay}s infinite; }}
+      .icon > circle {{ animation: about-nod {dur:.2f}s ease-in-out {delay}s infinite; }}
+      .icon > path {{ animation: about-body {dur:.2f}s ease-in-out {delay}s infinite; }}
     }}
     @keyframes about-nod {{ 0%, 100% {{ transform: translateY(0.6px); }} 50% {{ transform: translateY(-1px); }} }}
     @keyframes about-body {{ 0%, 100% {{ opacity: 0.8; }} 50% {{ opacity: 1; }} }}
 """
     if name == "mods":
         return f"""    @media (prefers-reduced-motion: no-preference) {{
-      .icon > circle {{ transform-box: fill-box; transform-origin: center; }}
-      .icon > circle:nth-of-type(1) {{ animation: mods-dot 1.8s ease-in-out {delay}s infinite; }}
-      .icon > circle:nth-of-type(2) {{ animation: mods-dot 1.8s ease-in-out {delay - 0.9:.1f}s infinite; }}
+      .icon > circle {{ transform-box: fill-box; transform-origin: center; animation: mods-dot {dur:.2f}s ease-in-out {delay}s infinite; }}
     }}
     @keyframes mods-dot {{ 0%, 100% {{ opacity: 0.45; transform: scale(0.8); }} 50% {{ opacity: 1; transform: scale(1.15); }} }}
 """
@@ -158,33 +156,30 @@ def icon_extra(name, dur, delay):
 """
     if name == "browse":
         return f"""    @media (prefers-reduced-motion: no-preference) {{
-      .icon g > rect {{ transform-box: fill-box; transform-origin: center; animation: tile-pulse 3.2s ease-in-out {delay}s infinite; }}
-      .icon g > rect:nth-child(2) {{ animation-delay: {delay - 0.15:.1f}s; }}
-      .icon g > rect:nth-child(3) {{ animation-delay: {delay - 0.3:.1f}s; }}
-      .icon g > rect:nth-child(4) {{ animation-delay: {delay - 0.45:.1f}s; }}
+      .icon g > rect {{ transform-box: fill-box; transform-origin: center; animation: tile-pulse {dur:.2f}s ease-in-out {delay}s infinite; }}
     }}
     @keyframes tile-pulse {{ 0%, 100% {{ transform: scale(1); opacity: 0.78; }} 50% {{ transform: scale(1.14); opacity: 1; }} }}
 """
     if name == "website":
         return f"""    @media (prefers-reduced-motion: no-preference) {{
       .icon > ellipse, .icon > path {{ transform-box: fill-box; transform-origin: center; }}
-      .icon > ellipse {{ animation: meridian 3.8s ease-in-out {delay}s infinite; }}
-      .icon > path {{ animation: equator 3.8s ease-in-out {delay}s infinite; }}
+      .icon > ellipse {{ animation: meridian {dur:.2f}s ease-in-out {delay}s infinite; }}
+      .icon > path {{ animation: equator {dur:.2f}s ease-in-out {delay}s infinite; }}
     }}
     @keyframes meridian {{ 0%, 100% {{ transform: scaleX(0.55); opacity: 0.65; }} 50% {{ transform: scaleX(1.15); opacity: 1; }} }}
     @keyframes equator {{ 0%, 100% {{ transform: scaleX(0.82); opacity: 0.65; }} 50% {{ transform: scaleX(1); opacity: 1; }} }}
 """
     if name == "download":
         return f"""    @media (prefers-reduced-motion: no-preference) {{
-      .icon > path:nth-child(1), .icon > path:nth-child(2) {{ animation: arrow-drop 2.2s ease-in-out {delay}s infinite; }}
-      .icon > path:nth-child(3) {{ animation: tray-glow 2.2s ease-in-out {delay}s infinite; }}
+      .icon > path:nth-child(1), .icon > path:nth-child(2) {{ animation: arrow-drop {dur:.2f}s ease-in-out {delay}s infinite; }}
+      .icon > path:nth-child(3) {{ animation: tray-glow {dur:.2f}s ease-in-out {delay}s infinite; }}
     }}
     @keyframes arrow-drop {{ 0%, 100% {{ transform: translateY(-1.6px); }} 50% {{ transform: translateY(1.8px); }} }}
     @keyframes tray-glow {{ 0%, 100% {{ opacity: 0.7; }} 50% {{ opacity: 1; }} }}
 """
     if name == "confirmation":
         return f"""    @media (prefers-reduced-motion: no-preference) {{
-      .icon > path:nth-child(2) {{ transform-box: fill-box; transform-origin: center; animation: check-pop 3.8s ease-in-out {delay}s infinite; }}
+      .icon > path:nth-child(2) {{ transform-box: fill-box; transform-origin: center; animation: check-pop {dur:.2f}s ease-in-out {delay}s infinite; }}
     }}
     @keyframes check-pop {{ 0%, 100% {{ transform: scale(1); opacity: 1; }} 35% {{ transform: scale(0.5); opacity: 0.3; }} 52% {{ transform: scale(1.1); opacity: 1; }} 64% {{ transform: scale(1); }} }}
 """
@@ -204,19 +199,22 @@ def icon_extra(name, dur, delay):
 """
     if name == "visits":
         return f"""    @media (prefers-reduced-motion: no-preference) {{
-      .icon > circle {{ transform-box: fill-box; transform-origin: center; animation: pupil-look 4s ease-in-out {delay}s infinite; }}
+      .icon > circle {{ transform-box: fill-box; transform-origin: center; animation: pupil-look {dur:.2f}s ease-in-out {delay}s infinite; }}
     }}
     @keyframes pupil-look {{ 0%, 100% {{ transform: translateX(0); }} 25% {{ transform: translateX(1.6px); }} 50% {{ transform: translateX(0); }} 75% {{ transform: translateX(-1.6px); }} }}
 """
     return ""
 
 
+ICON_DURATION = 4.0
+GLINT_DURATION = 5.2
+
+
 def icon_css(name):
-    seed = sum(map(ord, name))
-    dur = 3.4 + (seed % 4) * 0.25
-    delay = -round(((seed % 40) + 1) / 10, 1)
-    glint_dur = 5.2 + (seed % 5) * 0.3
-    glint_delay = -round(((seed % 50) + 1) / 10, 1)
+    dur = ICON_DURATION
+    delay = 0.0
+    glint_dur = GLINT_DURATION
+    glint_delay = 0.0
     motion = MOTION.get(name, "float")
     motion_rule = (
         f"      .icon {{ animation: {motion} {dur:.2f}s ease-in-out {delay}s infinite; }}\n"
@@ -229,7 +227,7 @@ def icon_css(name):
     .halo {{ opacity: .55; }}
     .glint {{ opacity: 0; }}
     @media (prefers-reduced-motion: no-preference) {{
-      .halo {{ animation: halo {dur + 0.4:.2f}s ease-in-out {delay}s infinite; }}
+      .halo {{ animation: halo {dur:.2f}s ease-in-out {delay}s infinite; }}
 {motion_rule}      .glint {{ animation: glint {glint_dur:.2f}s cubic-bezier(0.33, 1, 0.68, 1) {glint_delay}s infinite; }}
     }}
     @keyframes halo {{ 0%, 100% {{ opacity: .25; transform: scale(.82); }} 50% {{ opacity: .95; transform: scale(1.16); }} }}

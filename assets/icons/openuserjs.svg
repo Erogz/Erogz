@@ -4,9 +4,9 @@
     .halo { opacity: .55; }
     .glint { opacity: 0; }
     @media (prefers-reduced-motion: no-preference) {
-      .halo { animation: halo 4.30s ease-in-out -2.3s infinite; }
-      .icon { animation: float 3.90s ease-in-out -2.3s infinite; }
-      .glint { animation: glint 5.80s cubic-bezier(0.33, 1, 0.68, 1) -0.3s infinite; }
+      .halo { animation: halo 4.00s ease-in-out 0.0s infinite; }
+      .icon { animation: float 4.00s ease-in-out 0.0s infinite; }
+      .glint { animation: glint 5.20s cubic-bezier(0.33, 1, 0.68, 1) 0.0s infinite; }
     }
     @keyframes halo { 0%, 100% { opacity: .25; transform: scale(.82); } 50% { opacity: .95; transform: scale(1.16); } }
     @keyframes float { 0%, 100% { transform: translateY(1.3px) scale(.98); } 50% { transform: translateY(-1.6px) scale(1.03); } }
@@ -24,8 +24,8 @@
       15%, 100% { opacity: 0; transform: translateX(64px) skewX(-20deg); }
     }
     @media (prefers-reduced-motion: no-preference) {
-      .icon > path:nth-child(1) { animation: brace-l 3.90s ease-in-out -2.3s infinite; }
-      .icon > path:nth-child(2) { animation: brace-r 3.90s ease-in-out -2.3s infinite; }
+      .icon > path:nth-child(1) { animation: brace-l 4.00s ease-in-out 0.0s infinite; }
+      .icon > path:nth-child(2) { animation: brace-r 4.00s ease-in-out 0.0s infinite; }
     }
     @keyframes brace-l { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-1.3px); } }
     @keyframes brace-r { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(1.3px); } }

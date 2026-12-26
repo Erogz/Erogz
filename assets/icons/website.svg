@@ -4,9 +4,9 @@
     .halo { opacity: .55; }
     .glint { opacity: 0; }
     @media (prefers-reduced-motion: no-preference) {
-      .halo { animation: halo 4.55s ease-in-out -3.6s infinite; }
-      .icon { animation: breathe 4.15s ease-in-out -3.6s infinite; }
-      .glint { animation: glint 5.20s cubic-bezier(0.33, 1, 0.68, 1) -0.6s infinite; }
+      .halo { animation: halo 4.00s ease-in-out 0.0s infinite; }
+      .icon { animation: breathe 4.00s ease-in-out 0.0s infinite; }
+      .glint { animation: glint 5.20s cubic-bezier(0.33, 1, 0.68, 1) 0.0s infinite; }
     }
     @keyframes halo { 0%, 100% { opacity: .25; transform: scale(.82); } 50% { opacity: .95; transform: scale(1.16); } }
     @keyframes float { 0%, 100% { transform: translateY(1.3px) scale(.98); } 50% { transform: translateY(-1.6px) scale(1.03); } }
@@ -25,8 +25,8 @@
     }
     @media (prefers-reduced-motion: no-preference) {
       .icon > ellipse, .icon > path { transform-box: fill-box; transform-origin: center; }
-      .icon > ellipse { animation: meridian 3.8s ease-in-out -3.6s infinite; }
-      .icon > path { animation: equator 3.8s ease-in-out -3.6s infinite; }
+      .icon > ellipse { animation: meridian 4.00s ease-in-out 0.0s infinite; }
+      .icon > path { animation: equator 4.00s ease-in-out 0.0s infinite; }
     }
     @keyframes meridian { 0%, 100% { transform: scaleX(0.55); opacity: 0.65; } 50% { transform: scaleX(1.15); opacity: 1; } }
     @keyframes equator { 0%, 100% { transform: scaleX(0.82); opacity: 0.65; } 50% { transform: scaleX(1); opacity: 1; } }
