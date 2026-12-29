@@ -49,8 +49,8 @@ const MODS = [
 const itemUrl = (id) => `https://steamcommunity.com/sharedfiles/filedetails/?id=${id}`;
 const thumbUrl = (url) =>
   `${url}?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true`;
-const icon = (name, alt = "") =>
-  `<img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/${name}.svg" width="20" alt="${alt}" align="texttop" />`;
+const icon = (name, alt = "", size = 20, align = "texttop") =>
+  `<img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/${name}.svg" width="${size}" alt="${alt}" align="${align}" />`;
 
 function compact(n) {
   if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`;
@@ -140,10 +140,12 @@ function render(mods, eol) {
       ? ` <a href="https://www.youtube.com/watch?v=${mod.youtube}">${icon(
           "youtube",
           `Watch ${mod.name} compared with vanilla on YouTube`,
+          18,
+          "absbottom",
         )}</a>`
       : "";
     lines.push(
-      `      <sub>${icon("subscribers")} <b>${compact(mod.subs)}</b> subscribers</sub>${youtube}`,
+      `      <sub>${icon("subscribers", "", 18, "absbottom")} <b>${compact(mod.subs)}</b> subscribers${youtube}</sub>`,
     );
     lines.push("    </td>");
   }

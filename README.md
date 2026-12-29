@@ -39,19 +39,19 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095"><img src="https://images.steamusercontent.com/ugc/16897693279592192926/CB6D2DE92235FA3C6A7AB98231E9B4EDDDDB939D/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better Corpse Burning" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095">Better Corpse Burning</a></b><br />
       <sub>Light one corpse and the whole pile follows. No gasoline needed.</sub><br />
-      <sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="20" alt="" align="texttop" /> <b>72.7K</b> subscribers</sub> <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/youtube.svg" width="20" alt="Watch Better Corpse Burning compared with vanilla on YouTube" align="texttop" /></a>
+      <sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="18" alt="" align="absbottom" /> <b>72.7K</b> subscribers <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/youtube.svg" width="18" alt="Watch Better Corpse Burning compared with vanilla on YouTube" align="absbottom" /></a></sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457"><img src="https://images.steamusercontent.com/ugc/14326445808747581213/0F6C1F848A3E538A7A6A9761C880618E69D86918/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better World Map" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457">Better World Map</a></b><br />
       <sub>Point-of-interest labels that only reveal what you have explored.</sub><br />
-      <sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="20" alt="" align="texttop" /> <b>52.1K</b> subscribers</sub>
+      <sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="18" alt="" align="absbottom" /> <b>52.1K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454"><img src="https://images.steamusercontent.com/ugc/13979472124258191342/874DE2EA5842FA1F828C13BD21D8ACCF7597B86F/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Realistic Recipes" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454">Realistic Recipes</a></b><br />
       <sub>176 recipes for the items vanilla forgot to make craftable.</sub><br />
-      <sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="20" alt="" align="texttop" /> <b>27.8K</b> subscribers</sub>
+      <sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="18" alt="" align="absbottom" /> <b>27.8K</b> subscribers</sub>
     </td>
   </tr>
 </table>
