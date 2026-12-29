@@ -23,7 +23,7 @@
     }
     @keyframes gem-halo {
       0%, 100% { transform: scale(1); opacity: 0.12; }
-      50% { transform: scale(1.5); opacity: 0.38; }
+      50% { transform: scale(1.4); opacity: 0.38; }
     }
     @keyframes orbit {
       0% { transform: rotate(0deg); opacity: 0; }
@@ -50,7 +50,7 @@
     <rect class="flow" x="-260" y="13" width="280" height="2" fill="url(#flow)"/>
   </g>
   <g transform="rotate(45 600 14)">
-    <rect class="halo" x="589" y="3" width="22" height="22" rx="5" fill="#2dd4bf"/>
+    <rect class="halo" x="593" y="7" width="14" height="14" rx="3" fill="#2dd4bf"/>
     <rect class="gem" x="594" y="8" width="12" height="12" rx="2" fill="#0d9488"/>
   </g>
   <circle class="spark" cx="609" cy="14" r="1.6" fill="#5eead4"/>

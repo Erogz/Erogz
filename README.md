@@ -31,7 +31,7 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
 <!-- MODS:START -->
 <p align="center">Small, configurable quality-of-life mods for Build 42.</p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/mods-count.svg" width="20" alt="" align="texttop" /> <b>10</b> mods · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="20" alt="" align="texttop" /> <b>159K+</b> subscribers · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/visits.svg" width="20" alt="" align="texttop" /> <b>177K</b> visits · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/conversion.svg" width="20" alt="" align="texttop" /> <b>90%</b> of visitors subscribe · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/favorites.svg" width="20" alt="" align="texttop" /> <b>5.6K</b> favorites</p>
+<p align="center"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/mods-count.svg" width="20" alt="" align="texttop" /> <b>10</b> mods · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="20" alt="" align="texttop" /> <b>162K+</b> subscribers · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/visits.svg" width="20" alt="" align="texttop" /> <b>180K</b> visits · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/conversion.svg" width="20" alt="" align="texttop" /> <b>90%</b> of visitors subscribe · <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/favorites.svg" width="20" alt="" align="texttop" /> <b>5.7K</b> favorites</p>
 
 <table>
   <tr>
@@ -39,43 +39,25 @@ Automotive Technology associate degree; now finishing one in Computer Programmin
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095"><img src="https://images.steamusercontent.com/ugc/16897693279592192926/CB6D2DE92235FA3C6A7AB98231E9B4EDDDDB939D/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better Corpse Burning" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3790089095">Better Corpse Burning</a></b><br />
       <sub>Light one corpse and the whole pile follows. No gasoline needed.</sub><br />
-      <sub><b>71.7K</b> subscribers</sub>
+      <sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="20" alt="" align="texttop" /> <b>72.7K</b> subscribers</sub> <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/youtube.svg" width="20" alt="Watch Better Corpse Burning compared with vanilla on YouTube" align="texttop" /></a>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457"><img src="https://images.steamusercontent.com/ugc/14326445808747581213/0F6C1F848A3E538A7A6A9761C880618E69D86918/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Better World Map" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3794379457">Better World Map</a></b><br />
       <sub>Point-of-interest labels that only reveal what you have explored.</sub><br />
-      <sub><b>50.6K</b> subscribers</sub>
+      <sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="20" alt="" align="texttop" /> <b>52.1K</b> subscribers</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454"><img src="https://images.steamusercontent.com/ugc/13979472124258191342/874DE2EA5842FA1F828C13BD21D8ACCF7597B86F/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width="210" alt="Realistic Recipes" /></a><br />
       <b><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3795521454">Realistic Recipes</a></b><br />
       <sub>176 recipes for the items vanilla forgot to make craftable.</sub><br />
-      <sub><b>27.1K</b> subscribers</sub>
+      <sub><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/subscribers.svg" width="20" alt="" align="texttop" /> <b>27.8K</b> subscribers</sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE">
-    <img src="https://i.ytimg.com/vi/Co_qMpWmnCE/maxresdefault.jpg" width="600" alt="Better Corpse Burning: vanilla vs mod comparison" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>Code Smith compared Better Corpse Burning with the vanilla corpse burn.</sub>
-</p>
-
-<p align="center">
   <a href="https://steamcommunity.com/workshop/filedetails/?id=3794378049"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/browse.svg" width="20" alt="" align="texttop" /> <b>Browse all 10 mods →</b></a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/steam.svg" width="20" alt="" align="texttop" /> Also on the Workshop: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3791212955">All Crayons</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3791681525">More Sheet Recipes</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3792437164">Kentucky Occupations and Traits</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3793095470">Metal Barrel Rain Collector</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3793432995">Fish Guts Bait</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3796018564">Numeric Condition</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3796005988">Uncapped FPS</a>
-</p>
-
-<p align="center">
-<sub>Workshop numbers refresh automatically on the 1st of each month.</sub>
 </p>
 <!-- MODS:END -->
 
@@ -172,7 +154,7 @@ https://github.com/user-attachments/assets/5a0ca455-b319-4a31-a515-0fa57c8b7fcc
   <a href="https://greasyfork.org/scripts/580709-openfrontio-trooptiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/greasyfork-badge.svg" height="48" alt="GreasyFork" /></a>
   <a href="https://openuserjs.org/scripts/Erogz/OpenFrontIO-TroopTiming"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/openuserjs-badge.svg" height="48" alt="OpenUserJS" /></a>
   <a href="https://github.com/Erogz/OpenFrontIO-TroopTiming/blob/main/assets/DeveloperAnswered.png"><img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/confirmation-badge.svg" height="48" alt="Confirmation" /></a><br />
-  <!-- INSTALLS:START --><sub><b>412</b> installs on GreasyFork</sub><!-- INSTALLS:END -->
+  <!-- INSTALLS:START --><sub><b>414</b> installs on GreasyFork</sub><!-- INSTALLS:END -->
 </p>
 
 <!-- Yetenekler -->

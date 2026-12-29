@@ -22,6 +22,7 @@ const MODS = [
     id: "3790089095",
     name: "Better Corpse Burning",
     blurb: "Light one corpse and the whole pile follows. No gasoline needed.",
+    youtube: "Co_qMpWmnCE",
     featured: true,
   },
   {
@@ -48,8 +49,8 @@ const MODS = [
 const itemUrl = (id) => `https://steamcommunity.com/sharedfiles/filedetails/?id=${id}`;
 const thumbUrl = (url) =>
   `${url}?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true`;
-const icon = (name) =>
-  `<img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/${name}.svg" width="20" alt="" align="texttop" />`;
+const icon = (name, alt = "") =>
+  `<img src="https://raw.githubusercontent.com/Erogz/Erogz/main/assets/icons/${name}.svg" width="20" alt="${alt}" align="texttop" />`;
 
 function compact(n) {
   if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(1)}M`;
@@ -100,7 +101,6 @@ async function fetchStats() {
 
 function render(mods, eol) {
   const featured = mods.filter((m) => m.featured);
-  const others = mods.filter((m) => !m.featured);
   const totalSubs = mods.reduce((sum, m) => sum + m.subs, 0);
   const totalFavs = mods.reduce((sum, m) => sum + m.favs, 0);
   const totalViews = mods.reduce((sum, m) => sum + m.views, 0);
@@ -136,43 +136,23 @@ function render(mods, eol) {
       `      <b><a href="${itemUrl(mod.id)}">${mod.name}</a></b><br />`,
     );
     lines.push(`      <sub>${mod.blurb}</sub><br />`);
-    lines.push(`      <sub><b>${compact(mod.subs)}</b> subscribers</sub>`);
+    const youtube = mod.youtube
+      ? ` <a href="https://www.youtube.com/watch?v=${mod.youtube}">${icon(
+          "youtube",
+          `Watch ${mod.name} compared with vanilla on YouTube`,
+        )}</a>`
+      : "";
+    lines.push(
+      `      <sub>${icon("subscribers")} <b>${compact(mod.subs)}</b> subscribers</sub>${youtube}`,
+    );
     lines.push("    </td>");
   }
   lines.push("  </tr>");
   lines.push("</table>");
   lines.push("");
   lines.push('<p align="center">');
-  lines.push('  <a href="https://www.youtube.com/watch?v=Co_qMpWmnCE">');
-  lines.push(
-    '    <img src="https://i.ytimg.com/vi/Co_qMpWmnCE/maxresdefault.jpg" width="600" alt="Better Corpse Burning: vanilla vs mod comparison" />',
-  );
-  lines.push("  </a>");
-  lines.push("</p>");
-  lines.push("");
-  lines.push('<p align="center">');
-  lines.push(
-    "  <sub>Code Smith compared Better Corpse Burning with the vanilla corpse burn.</sub>",
-  );
-  lines.push("</p>");
-  lines.push("");
-  lines.push('<p align="center">');
   lines.push(
     `  <a href="${COLLECTION_URL}">${icon("browse")} <b>Browse all ${mods.length} mods →</b></a>`,
-  );
-  lines.push("</p>");
-  lines.push("");
-  lines.push('<p align="center">');
-  lines.push(
-    `  ${icon("steam")} Also on the Workshop: ${others
-      .map((m) => `<a href="${itemUrl(m.id)}">${m.name}</a>`)
-      .join(" · ")}`,
-  );
-  lines.push("</p>");
-  lines.push("");
-  lines.push('<p align="center">');
-  lines.push(
-    "<sub>Workshop numbers refresh automatically on the 1st of each month.</sub>",
   );
   lines.push("</p>");
 
